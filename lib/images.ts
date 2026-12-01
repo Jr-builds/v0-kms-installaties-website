@@ -14,8 +14,8 @@ export const siteImages = {
   },
 
   'hero.home': {
-    src: '/hero-home-collage.png',
-    alt: 'Collage van KMS-installaties: elektra, airconditioning, laadpaal, warmtepomp en zonnepanelen',
+    src: '/hero-home-team.jpg',
+    alt: 'Kerem Sen en Mevlut Sumer van KMS Installaties bij hun bedrijfsbussen',
     label: 'Homepage hero',
   },
   'home.tegel.zakelijk': {
@@ -362,6 +362,17 @@ export const siteImages = {
     src: '/cameras-buiten.jpg',
     alt: 'Camera onderhoud en reparatie',
     label: 'Camera: onderhoud',
+  },
+
+  'team.kerem': {
+    src: '/team-kerem.jpg',
+    alt: 'Kerem Sen, eigenaar en elektrotechnicus bij KMS Installaties',
+    label: 'Teamfoto Kerem Sen',
+  },
+  'team.mevlut': {
+    src: '/team-mevlut.jpg',
+    alt: 'Mevlut Sumer, eigenaar en installatiespecialist bij KMS Installaties',
+    label: 'Teamfoto Mevlut Sumer',
   },
 } as const satisfies Record<string, SiteImageData>
 

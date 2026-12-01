@@ -163,6 +163,51 @@
     @apply relative z-10;
   }
 
+  .hero-home {
+    background-color: var(--color-kms-navy);
+    background-image: linear-gradient(
+      to bottom right,
+      var(--color-kms-navy) 0%,
+      var(--color-kms-navy-dark) 100%
+    );
+  }
+
+  .hero-home::before {
+    content: '';
+  }
+
+  @media (min-width: 64rem) {
+    .hero-home::before {
+      content: none;
+    }
+  }
+
+  .hero-home-blend {
+    background: linear-gradient(
+      to bottom right,
+      var(--color-kms-navy) 0%,
+      var(--color-kms-navy-dark) 100%
+    );
+    -webkit-mask-image: linear-gradient(
+      to right,
+      #000 0%,
+      #000 30%,
+      rgba(0, 0, 0, 0.82) 34%,
+      rgba(0, 0, 0, 0.42) 40%,
+      rgba(0, 0, 0, 0.1) 46%,
+      transparent 52%
+    );
+    mask-image: linear-gradient(
+      to right,
+      #000 0%,
+      #000 30%,
+      rgba(0, 0, 0, 0.82) 34%,
+      rgba(0, 0, 0, 0.42) 40%,
+      rgba(0, 0, 0, 0.1) 46%,
+      transparent 52%
+    );
+  }
+
   /* Soft navy tint on hero photos for depth and contrast */
   .hero-photo {
     @apply relative overflow-hidden rounded-xl shadow-2xl;

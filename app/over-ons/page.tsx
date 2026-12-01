@@ -10,14 +10,15 @@ import { pageReviews } from '@/lib/reviews'
 import { pageMetadata } from '@/lib/metadata'
 import { serviceAreaFromZwijndrecht } from '@/lib/service-area'
 import { siteStats } from '@/lib/site-stats'
+import { getImage } from '@/lib/images'
 
 export const metadata: Metadata = pageMetadata.overOns
 
 const reviews = pageReviews.overOns
 
 const specialists = [
-  { name: 'Kerem Sen', role: 'Eigenaar & Elektrotechnicus' },
-  { name: 'Mevlut Sumer', role: 'Eigenaar & Installatiespecialist' },
+  { name: 'Kerem Sen', role: 'Eigenaar & Elektrotechnicus', imageKey: 'team.kerem' },
+  { name: 'Mevlut Sumer', role: 'Eigenaar & Installatiespecialist', imageKey: 'team.mevlut' },
 ] as const
 
 export default function OverOnsPage() {
@@ -42,9 +43,18 @@ export default function OverOnsPage() {
               Onze specialisten
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
-              {specialists.map((person) => (
-                <SpecialistCard key={person.name} name={person.name} role={person.role} />
-              ))}
+              {specialists.map((person) => {
+                const photo = getImage(person.imageKey)
+                return (
+                  <SpecialistCard
+                    key={person.name}
+                    name={person.name}
+                    role={person.role}
+                    imageSrc={photo.src ?? ''}
+                    imageAlt={photo.alt}
+                  />
+                )
+              })}
             </div>
           </div>
         </section>

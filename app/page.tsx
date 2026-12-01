@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import Navbar from '@/components/navbar'
 import Footer from '@/components/footer'
@@ -126,10 +127,21 @@ export default async function HomePage() {
       <Navbar />
       <main id="main-content">
         {/* HERO */}
-        <section className="hero-navy pt-8 pb-12 sm:py-24">
-          <div className="hero-navy-content max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.25fr)] gap-10 lg:gap-12 items-center">
-              <div>
+        <section className="hero-navy hero-home pt-8 pb-12 sm:py-24 lg:py-0">
+          <div className="absolute inset-y-0 right-0 hidden w-[69%] lg:block">
+            <Image
+              src="/hero-home-team.jpg"
+              alt="Kerem Sen en Mevlut Sumer van KMS Installaties bij hun bedrijfsbussen"
+              fill
+              priority
+              sizes="69vw"
+              className="object-cover object-center"
+            />
+          </div>
+          <div className="hero-home-blend pointer-events-none absolute inset-0 hidden lg:block" aria-hidden />
+          <div className="hero-navy-content mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 lg:pt-24 lg:pb-12">
+            <div className="relative max-w-xl">
+              <div className="relative">
                 <h1 className="heading-hero-home text-white mb-5">
                   <EditableText
                     textKey="home.hero.title"
@@ -161,18 +173,18 @@ export default async function HomePage() {
                   <HeroPhoneButton className="text-center" />
                 </div>
               </div>
-              <div className="hero-photo hero-photo-collage">
-                <EditableImage
-                  imageKey="hero.home"
-                  label={heroImage.label}
-                  src={heroImage.src}
-                  alt={heroImage.alt}
-                  aspectRatio="aspect-[3/2]"
-                  className="w-full"
-                  priority
-                  sizePreset="hero"
-                />
-              </div>
+            </div>
+            <div className="hero-photo hero-photo-collage mt-10 lg:hidden">
+              <EditableImage
+                imageKey="hero.home"
+                label={heroImage.label}
+                src="/hero-home-team.jpg"
+                alt="Kerem Sen en Mevlut Sumer van KMS Installaties bij hun bedrijfsbussen"
+                aspectRatio="aspect-[3/2]"
+                className="w-full"
+                priority
+                sizePreset="hero"
+              />
             </div>
           </div>
         </section>
