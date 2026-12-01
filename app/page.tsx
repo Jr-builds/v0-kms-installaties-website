@@ -17,6 +17,7 @@ import TrustHighlightGrid from '@/components/trust-highlight-grid'
 import { Button } from '@/components/ui/button'
 import type { SiteImageKey } from '@/lib/images'
 import { resolveImage } from '@/lib/supabase/site-images'
+import { resolveText } from '@/lib/supabase/site-texts'
 import { pageReviews } from '@/lib/reviews'
 import { pageMetadata } from '@/lib/metadata'
 import { DEFAULT_HERO_SUBTITLE } from '@/lib/seasonal'
@@ -120,7 +121,12 @@ const reviews = pageReviews.home
 const merken = ['ABB', 'Hager', 'Alfen', 'Gira', 'Jung', 'Zaptec', 'Mitsubishi Heavy', 'Daikin', 'LG', 'Mitsubishi Electric', 'Itho Daalderop', 'DUCO']
 
 export default async function HomePage() {
-  const heroImage = await resolveImage('hero.home')
+  const [heroImage, heroTitle, heroTitleAccent, heroSubtitle] = await Promise.all([
+    resolveImage('hero.home'),
+    resolveText('home.hero.title', 'Elektra en Airco, vakkundig geïnstalleerd - '),
+    resolveText('home.hero.titleAccent', 'altijd bereikbaar'),
+    resolveText('home.hero.subtitle', DEFAULT_HERO_SUBTITLE),
+  ])
 
   return (
     <>
@@ -146,13 +152,13 @@ export default async function HomePage() {
                   <EditableText
                     textKey="home.hero.title"
                     label="Homepage hero titel"
-                    defaultValue="Elektra en Airco, vakkundig geïnstalleerd - "
+                    defaultValue={heroTitle}
                     as="span"
                   />
                   <EditableText
                     textKey="home.hero.titleAccent"
                     label="Homepage hero accent"
-                    defaultValue="altijd bereikbaar"
+                    defaultValue={heroTitleAccent}
                     as="span"
                     className="text-kms-yellow"
                   />
@@ -161,7 +167,7 @@ export default async function HomePage() {
                   <EditableText
                     textKey="home.hero.subtitle"
                     label="Homepage hero ondertitel"
-                    defaultValue={DEFAULT_HERO_SUBTITLE}
+                    defaultValue={heroSubtitle}
                     as="span"
                     multiline
                   />
