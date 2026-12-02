@@ -199,7 +199,7 @@ export const pageMetadata = {
   overOns: createPageMetadata({
     title: 'Over Ons | Vakmanschap uit Zwijndrecht',
     description:
-      `KMS Installaties is opgericht door Kerem Sen en Mevlut Sumer. 10+ jaar ervaring, 200+ projecten en werkgebied ${serviceAreaDisplay}.`,
+      `KMS Installaties is opgericht door Kerem Sen en Mevlüt Sümer. 10+ jaar ervaring, 200+ projecten en werkgebied ${serviceAreaDisplay}.`,
     path: '/over-ons',
     imageKey: 'hero.home',
   }),

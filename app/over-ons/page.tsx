@@ -18,7 +18,7 @@ const reviews = pageReviews.overOns
 
 const specialists = [
   { name: 'Kerem Sen', role: 'Eigenaar & Elektrotechnicus', imageKey: 'team.kerem' },
-  { name: 'Mevlut Sumer', role: 'Eigenaar & Servicetechnicus', imageKey: 'team.mevlut' },
+  { name: 'Mevlüt Sümer', role: 'Eigenaar & Servicetechnicus', imageKey: 'team.mevlut' },
 ] as const
 
 export default function OverOnsPage() {
@@ -32,7 +32,7 @@ export default function OverOnsPage() {
               Vakmanschap met een persoonlijk verhaal
             </h1>
             <p className="text-blue-200 text-lg leading-relaxed max-w-2xl mx-auto">
-              KMS Installaties is opgericht door Kerem Sen en Mevlut Sumer, twee vakmannen met een gedeelde passie voor techniek en kwaliteit. {serviceAreaFromZwijndrecht}
+              KMS Installaties is opgericht door Kerem Sen en Mevlüt Sümer, twee vakmannen met een gedeelde passie voor techniek en kwaliteit. {serviceAreaFromZwijndrecht}
             </p>
           </div>
         </section>

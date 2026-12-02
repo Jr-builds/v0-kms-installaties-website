@@ -137,7 +137,7 @@ export default async function HomePage() {
           <div className="absolute inset-y-0 right-0 hidden w-[69%] lg:block">
             <Image
               src="/hero-home-team.jpg"
-              alt="Kerem Sen en Mevlut Sumer van KMS Installaties bij hun bedrijfsbussen"
+              alt="Kerem Sen en Mevlüt Sümer van KMS Installaties bij hun bedrijfsbussen"
               fill
               priority
               sizes="69vw"
@@ -185,7 +185,7 @@ export default async function HomePage() {
                 imageKey="hero.home"
                 label={heroImage.label}
                 src="/hero-home-team.jpg"
-                alt="Kerem Sen en Mevlut Sumer van KMS Installaties bij hun bedrijfsbussen"
+                alt="Kerem Sen en Mevlüt Sümer van KMS Installaties bij hun bedrijfsbussen"
                 aspectRatio="aspect-[3/2]"
                 className="w-full"
                 priority

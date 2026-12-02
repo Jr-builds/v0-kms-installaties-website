@@ -15,7 +15,7 @@ export const siteImages = {
 
   'hero.home': {
     src: '/hero-home-team.jpg',
-    alt: 'Kerem Sen en Mevlut Sumer van KMS Installaties bij hun bedrijfsbussen',
+    alt: 'Kerem Sen en Mevlüt Sümer van KMS Installaties bij hun bedrijfsbussen',
     label: 'Homepage hero',
   },
   'home.tegel.zakelijk': {
@@ -371,8 +371,8 @@ export const siteImages = {
   },
   'team.mevlut': {
     src: '/team-mevlut.jpg',
-    alt: 'Mevlut Sumer, eigenaar en installatiespecialist bij KMS Installaties',
-    label: 'Teamfoto Mevlut Sumer',
+    alt: 'Mevlüt Sümer, eigenaar en installatiespecialist bij KMS Installaties',
+    label: 'Teamfoto Mevlüt Sümer',
   },
 } as const satisfies Record<string, SiteImageData>
 
