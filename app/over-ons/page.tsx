@@ -18,7 +18,7 @@ const reviews = pageReviews.overOns
 
 const specialists = [
   { name: 'Kerem Sen', role: 'Eigenaar & Elektrotechnicus', imageKey: 'team.kerem' },
-  { name: 'Mevlut Sumer', role: 'Eigenaar & Installatiespecialist', imageKey: 'team.mevlut' },
+  { name: 'Mevlut Sumer', role: 'Eigenaar & Servicetechnicus', imageKey: 'team.mevlut' },
 ] as const
 
 export default function OverOnsPage() {
