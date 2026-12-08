@@ -96,6 +96,26 @@ const faqItems = [
     answer:
       'Ja, met een slimme laadpaal laadt u efficiënter en kunt u laden afstemmen op uw stroomverbruik of zonnepanelen. Wij adviseren u over de mogelijkheden voor uw situatie.',
   },
+  {
+    question: 'Is er subsidie voor een laadpaal bij mijn woning?',
+    answer:
+      'Voor een laadpaal bij uw eigen woning kunt u geen gebruikmaken van de SPRILA van RVO: die regeling geldt niet voor particuliere bewoners. Woont u in een appartement met een VvE? Dan kan de VvE via de SVVE van RVO subsidie krijgen voor advies en de basisvoorziening op het parkeerterrein, niet voor de laadpalen zelf. Sommige gemeenten geven wel subsidie voor een laadpaal thuis, soms alleen als de paal ook voor anderen toegankelijk is. Kijk daarvoor op de website van uw gemeente. Stand: december 2026.',
+  },
+  {
+    question: 'Wat betekent het einde van de salderingsregeling voor mijn laadpaal?',
+    answer:
+      'Sinds 1 januari 2027 bestaat de salderingsregeling niet meer. Stroom van uw zonnepanelen die u teruglevert, kunt u niet meer wegstrepen tegen de stroom die u afneemt. U krijgt daarvoor een terugleververgoeding van uw energieleverancier. Laadt u uw auto op het moment dat uw panelen stroom opwekken, dan gebruikt u die stroom zelf. Met een slimme laadpaal kunt u het laden daarop afstemmen. Stand: december 2026.',
+  },
+  {
+    question: 'Kan ik geld krijgen voor het laden van mijn auto thuis?',
+    answer:
+      'Ja, sinds 1 januari 2026 kan dat met emissiereductie-eenheden (ERE\'s). Dit is geen subsidie. U meldt zich aan bij een inboekdienstverlener, die de ERE\'s voor u verkoopt. Uw laadpaal heeft daarvoor een ingebouwde kWh-meter nodig, een zogenoemde MID-meter. Stand: december 2026.',
+  },
+  {
+    question: 'Is er subsidie voor laadpalen bij mijn bedrijf?',
+    answer:
+      'Ondernemers die bij de KVK staan ingeschreven, kunnen bij RVO subsidie aanvragen voor laadpunten op hun eigen of gehuurde terrein: de SPRILA. Kijk op rvo.nl voor de actuele aanvraagperiode, het budget en de voorwaarden. Wij adviseren u over de installatie. Stand: december 2026.',
+  },
 ]
 
 export default function LaadpaalPage() {
