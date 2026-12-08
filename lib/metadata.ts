@@ -185,7 +185,7 @@ export const pageMetadata = {
   cameras: createPageMetadata({
     title: "Camera's & Beveiligingssystemen | AVG-compliant",
     description:
-      "Camerasystemen voor woning en bedrijf. AVG-compliant geïnstalleerd met app-koppeling, NVR-opslag en jaarlijks onderhoud.",
+      "Camerasystemen voor woning en bedrijf, met oog voor privacy, app-koppeling, NVR-opslag en jaarlijks onderhoud.",
     path: '/cameras-systemen',
     imageKey: 'hero.cameras',
   }),
