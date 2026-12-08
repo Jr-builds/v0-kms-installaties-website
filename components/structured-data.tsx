@@ -1,15 +1,19 @@
-import { businessInfo } from '@/lib/business'
+import { btwId, businessInfo, kvkNumber } from '@/lib/business'
+import { BUSINESS_ID } from '@/lib/schema'
 import { serviceAreaProvinces } from '@/lib/service-area'
 import { trustLinks } from '@/lib/trust-links'
 
 export default async function StructuredData() {
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': ['LocalBusiness', 'Electrician'],
+    '@type': ['LocalBusiness', 'Electrician', 'HVACBusiness'],
+    '@id': BUSINESS_ID,
     name: businessInfo.name,
     url: businessInfo.url,
     telephone: businessInfo.telephone,
     email: businessInfo.email,
+    vatID: btwId,
+    iso6523Code: `0106:${kvkNumber}`,
     image: `${businessInfo.url}${businessInfo.image}`,
     logo: `${businessInfo.url}${businessInfo.logo}`,
     address: {

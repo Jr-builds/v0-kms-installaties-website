@@ -2,6 +2,8 @@ import { businessInfo } from '@/lib/business'
 import { SITE_URL } from '@/lib/metadata'
 import { serviceAreaProvinces } from '@/lib/service-area'
 
+export const BUSINESS_ID = `${SITE_URL}/#bedrijf`
+
 export interface FaqItem {
   question: string
   answer: string
