@@ -76,7 +76,7 @@ const dienstenCards: {
     imageKey: 'hero.cameras',
     textKey: 'dienst.cameras',
     title: "Camera's en Systemen",
-    description: 'Altijd zicht op uw pand, AVG-compliant geïnstalleerd',
+    description: 'Altijd zicht op uw pand, met oog voor privacy',
     href: '/cameras-systemen',
   },
 ]
