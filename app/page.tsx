@@ -227,7 +227,7 @@ export default async function HomePage() {
               <EditableText
                 textKey="home.diensten.intro"
                 label="Homepage diensten intro"
-                defaultValue={`KMS Installaties levert gecertificeerd elektra- en airconditioningwerk ${serviceAreaInPhrase}. Daarnaast verzorgen wij laadpalen, ventilatie, technisch vastgoedbeheer en camerabeveiliging.`}
+                defaultValue={`KMS Installaties is uw betrouwbare partner voor elektra, airconditioning, laadpalen, ventilatie, technisch vastgoedbeheer en camerasystemen. Wij leveren vakwerk voor particulieren en bedrijven ${serviceAreaInPhrase}.`}
                 as="span"
                 multiline
               />

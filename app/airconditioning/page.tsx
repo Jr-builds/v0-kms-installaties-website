@@ -18,12 +18,12 @@ import { pageReviews } from '@/lib/reviews'
 import { serviceAreaInPhrase } from '@/lib/service-area'
 
 const dienstenCards = [
-  { imageKey: 'airco.klimaatbeheersing' as const, imageLabel: 'Foto: kantoor klimaatbeheersing', title: 'Klimaatbeheersing kantoor & bedrijven', description: 'Installatie klimaatbeheersingssystemen, preventief onderhoud' },
+  { imageKey: 'airco.klimaatbeheersing' as const, imageLabel: 'Foto: kantoor klimaatbeheersing', title: 'Klimaatbeheersing kantoor & bedrijven', description: 'Complete klimaatoplossingen voor kantoren, winkels en bedrijfspanden. Comfortabel koelen, verwarmen en energiezuinig werken.' },
   { imageKey: 'airco.installatie' as const, imageLabel: 'Foto: wandunit airco installatie', title: 'Professionele installatie', description: 'Wandunits, plafondunits, multisplit-systemen' },
-  { imageKey: 'airco.onderhoud' as const, imageLabel: 'Foto: airco onderhoud service', title: 'Service & onderhoud', description: 'Periodiek onderhoud, reiniging, bijvullen' },
-  { imageKey: 'airco.storingen' as const, imageLabel: 'Foto: airco storing reparatie', title: 'Storingen & reparaties', description: 'Snelle diagnose, vervangen defecte onderdelen' },
-  { imageKey: 'airco.levering' as const, imageLabel: 'Foto: airco unit showroom', title: 'Levering van airco-units', description: 'Complete A-merk systemen, een aanspreekpunt voor advies en plaatsing' },
-  { imageKey: 'airco.wifi' as const, imageLabel: 'Foto: slimme app bediening airco', title: 'Wifi-modules & slimme bediening', description: 'App-koppeling, bediening op afstand' },
+  { imageKey: 'airco.onderhoud' as const, imageLabel: 'Foto: airco onderhoud service', title: 'Service & onderhoud', description: 'Periodiek onderhoud, reiniging en controle voor optimale prestaties, een langere levensduur en een gezond binnenklimaat.' },
+  { imageKey: 'airco.storingen' as const, imageLabel: 'Foto: airco storing reparatie', title: 'Storingen & reparaties', description: 'Snelle diagnose en vakkundige reparatie van airconditioningsystemen. Ook voor storingen en het vervangen van onderdelen.' },
+  { imageKey: 'airco.levering' as const, imageLabel: 'Foto: airco unit showroom', title: 'Levering van airco-units', description: 'Levering van A-merk airconditioners voor woningen en bedrijven. Advies op maat en professionele installatie.' },
+  { imageKey: 'airco.wifi' as const, imageLabel: 'Foto: slimme app bediening airco', title: 'Wifi-modules & slimme bediening', description: 'Bedien uw airconditioning eenvoudig via uw smartphone. Slimme wifi-oplossingen voor optimaal comfort en energiebesparing.' },
 ]
 
 const waaromItems = [

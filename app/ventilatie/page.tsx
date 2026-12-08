@@ -18,9 +18,9 @@ import { pageReviews } from '@/lib/reviews'
 import { serviceAreaInPhrase } from '@/lib/service-area'
 
 const dienstenCards = [
-  { imageKey: 'ventilatie.lbk' as const, imageLabel: 'Foto: luchtbehandelingskast utiliteit', title: 'Luchtbehandelingskasten (LBK) voor utiliteit', description: 'Preventief onderhoud, filters vervangen, GBS-controle' },
-  { imageKey: 'ventilatie.wtw' as const, imageLabel: 'Foto: WTW systeem woning', title: 'WTW-systemen', description: 'Ontwerp, aanleg en vervanging voor woning en utiliteit' },
-  { imageKey: 'ventilatie.mechanisch' as const, imageLabel: 'Foto: mechanische ventilatie installatie', title: 'Mechanische ventilatie', description: 'Ontwerp, aanleg en vervanging' },
+  { imageKey: 'ventilatie.lbk' as const, imageLabel: 'Foto: luchtbehandelingskast utiliteit', title: 'Luchtbehandelingskasten (LBK) voor utiliteit', description: 'Levering, installatie en onderhoud van luchtbehandelingskasten voor utiliteitsgebouwen. Inclusief filtervervanging, inspecties en GBS-controles.' },
+  { imageKey: 'ventilatie.wtw' as const, imageLabel: 'Foto: WTW systeem woning', title: 'WTW-systemen', description: 'Ontwerp, levering en installatie van WTW-systemen voor woningen en utiliteitsgebouwen. Energiezuinige ventilatie met warmteterugwinning voor een gezond binnenklimaat.' },
+  { imageKey: 'ventilatie.mechanisch' as const, imageLabel: 'Foto: mechanische ventilatie installatie', title: 'Mechanische ventilatie', description: 'Professionele aanleg, vervanging en onderhoud van mechanische ventilatiesystemen. Voor een gezonde luchtkwaliteit en optimale ventilatie in iedere ruimte.' },
   { imageKey: 'ventilatie.dakventilator' as const, imageLabel: 'Foto: dakventilator plat dak', title: 'Dakventilatoren', description: 'Ontwerp, aanleg en vervanging' },
   { imageKey: 'ventilatie.onderhoud' as const, imageLabel: 'Foto: ventilatie onderhoud filter', title: 'Onderhoud & storingen', description: 'Snelle diagnose, regelmatig onderhoud, rapportage' },
 ]
