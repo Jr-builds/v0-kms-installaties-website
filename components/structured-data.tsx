@@ -1,10 +1,8 @@
 import { businessInfo } from '@/lib/business'
-import { getGoogleRating } from '@/lib/google-rating'
 import { serviceAreaProvinces } from '@/lib/service-area'
 import { trustLinks } from '@/lib/trust-links'
 
 export default async function StructuredData() {
-  const google = await getGoogleRating()
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': ['LocalBusiness', 'Electrician'],
@@ -40,13 +38,6 @@ export default async function StructuredData() {
         name: city,
       })),
     ],
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: google.ratingValue,
-      reviewCount: google.reviewCount,
-      bestRating: 5,
-      worstRating: 1,
-    },
     sameAs: [businessInfo.googleRating.url, trustLinks.werkspot.href],
   }
 
