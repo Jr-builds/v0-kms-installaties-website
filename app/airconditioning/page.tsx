@@ -50,7 +50,7 @@ const faqItems = [
   { question: 'Zijn jullie STEK-gecertificeerd?', answer: 'Ja, wettelijk verplicht voor koelmiddelen en wij voldoen hieraan. Dit garandeert dat het werk veilig en conform de regelgeving wordt uitgevoerd.' },
   { question: 'Kan een airco ook verwarmen?', answer: 'Ja, moderne airco-systemen zijn ook warmtepompen en verwarmen efficiënt. In de winter kunt u uw airco gebruiken als verwarmingsbron.' },
   { question: 'Hoe lang duurt een airco installatie?', answer: 'Gemiddeld 1 werkdag voor een standaard wandunit. Bij grotere installaties of meerdere units kan dit langer duren.' },
-  { question: 'Is een airco subsidiabel?', answer: 'In sommige gevallen via de ISDE-regeling, afhankelijk van het type systeem en uw situatie. Wij adviseren u hier graag gratis over.' },
+  { question: 'Is een airco subsidiabel?', answer: 'Nee. Een airco is een lucht-lucht-warmtepomp, en daarvoor geeft de ISDE volgens RVO geen subsidie. Wilt u weten welke regelingen er voor uw woning wel zijn? Kijk op rvo.nl of vraag het ons.' },
 ]
 
 export default function AirconditioningPage() {
