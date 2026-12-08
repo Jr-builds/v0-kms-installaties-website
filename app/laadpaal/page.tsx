@@ -36,7 +36,7 @@ const dienstenCards = [
     imageLabel: 'Foto: meterkast aansluiting laadpaal',
     title: 'Meterkast en aansluiting',
     description:
-      'Controle van uw meterkast, extra groep met aardlekbeveiliging of 3-fase upgrade, NEN-conform uitgevoerd.',
+      'Controle en uitbreiding van uw meterkast voor een veilige laadpaalinstallatie. Inclusief extra groep, aardlekbeveiliging en 1- of 3-fase aansluiting volgens NEN-normen.',
   },
   {
     imageKey: 'laadpaal.onderhoud' as const,
