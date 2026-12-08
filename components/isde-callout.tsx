@@ -9,7 +9,7 @@ interface IsdeCalloutProps {
 export default function IsdeCallout({ variant = 'ventilatie' }: IsdeCalloutProps) {
   const body =
     variant === 'ventilatie'
-      ? 'Een WTW- of ventilatie-installatie kan in aanmerking komen voor ISDE-subsidie. Wij adviseren u gratis over de mogelijkheden voor uw situatie.'
+      ? 'Een WTW- of ventilatie-unit kan onder voorwaarden ISDE-subsidie krijgen. Of u in aanmerking komt, hangt af van uw woning en van de andere maatregelen die u neemt. De actuele voorwaarden staan bij RVO. Wij kijken gratis met u mee.'
       : 'Voor een airco (lucht-lucht-warmtepomp) geeft de ISDE geen subsidie. Dat staat in de veelgestelde vragen van RVO. Wij adviseren u graag over een systeem dat past bij uw woning.'
 
   return (

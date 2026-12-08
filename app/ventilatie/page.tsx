@@ -26,7 +26,7 @@ const dienstenCards = [
 ]
 
 const waaromItems = [
-  { title: 'ISDE-subsidie mogelijk', description: 'Een WTW-installatie kan subsidiabel zijn. Wij adviseren u gratis over de mogelijkheden.' },
+  { title: 'Advies over ISDE-subsidie', description: 'Een WTW-installatie kan onder voorwaarden subsidie krijgen. Wij kijken gratis met u mee of uw situatie in aanmerking komt.' },
   { title: 'Energiezuinig advies', description: 'Wij adviseren altijd de meest energiezuinige oplossing voor uw situatie.' },
   { title: 'Particulier en zakelijk', description: 'Van woning tot utiliteitsgebouw, wij installeren en onderhouden alle typen systemen.' },
 ]
@@ -35,7 +35,7 @@ const reviews = pageReviews.ventilatie
 
 const faqItems = [
   { question: 'Wat is een WTW-systeem?', answer: 'WTW staat voor warmteterugwinning. Het systeem ventileert verse lucht naar binnen terwijl het de warmte uit de afgevoerde lucht hergebruikt. Dit bespaart energie en verbetert de luchtkwaliteit.' },
-  { question: 'Is een WTW-installatie subsidiabel?', answer: 'Ja, via de ISDE-regeling. De hoogte van de subsidie hangt af van uw situatie. Wij adviseren u hier graag gratis over.' },
+  { question: 'Is een WTW-installatie subsidiabel?', answer: 'Soms. Een WTW-installatie kan onder voorwaarden ISDE-subsidie krijgen. Of u in aanmerking komt, hangt onder meer af van uw woning en van de andere maatregelen die u neemt. De actuele voorwaarden staan op rvo.nl. Wij kijken graag gratis met u mee.' },
   { question: 'Hoe vaak moet ventilatie onderhouden worden?', answer: 'Minimaal een keer per jaar voor optimale werking. Filters moeten regelmatig vervangen worden om luchtkwaliteit en energieverbruik op peil te houden.' },
   { question: 'Wat kost een WTW-installatie?', answer: 'Dit hangt af van uw woning en de gewenste oplossing. Vraag een vrijblijvende offerte aan via ons contactformulier.' },
   { question: 'Komen jullie ook voor kleine storingen?', answer: 'Ja, ook voor onderhoud en kleine reparaties zijn wij bereikbaar. Wij zijn beschikbaar van maandag tot zondag 07:00-20:00.' },
