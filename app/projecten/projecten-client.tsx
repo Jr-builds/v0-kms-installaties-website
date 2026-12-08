@@ -112,7 +112,7 @@ export default function ProjectenClient({ imageSources }: ProjectenClientProps) 
                   !prefersReducedMotion && 'project-grid-fade',
                 )}
               >
-                {filtered.map((project) => {
+                {filtered.map((project, index) => {
                   const imageKey = getProjectImageKeyForProject(project)
                   const image = resolveProjectImage(imageKey, imageSources)
 
@@ -133,6 +133,7 @@ export default function ProjectenClient({ imageSources }: ProjectenClientProps) 
                             placeholderLabel={`Project: ${project.title}`}
                             aspectRatio="aspect-video"
                             className="motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-[1.02]"
+                            priority={index === 0}
                             serverSrc={image.src}
                             serverAlt={image.alt}
                           />
