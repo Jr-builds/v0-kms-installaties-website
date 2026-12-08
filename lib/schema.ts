@@ -39,6 +39,7 @@ export function buildServiceSchema({ name, description, path }: ServiceSchemaOpt
     url: `${SITE_URL}${path}`,
     provider: {
       '@type': 'LocalBusiness',
+      '@id': BUSINESS_ID,
       name: businessInfo.name,
       url: businessInfo.url,
       telephone: businessInfo.telephone,
