@@ -17,7 +17,7 @@ export const certifications: Certification[] = [
     id: 'nen-3140',
     name: 'NEN 3140',
     description:
-      'Wettelijk vereist voor elektrische installaties. Elke installatie wordt gekeurd en geleverd met een groepenverklaring.',
+      'Wij leggen installaties aan volgens NEN 1010 en werken veilig volgens NEN 3140. Bij oplevering controleren wij de installatie en u krijgt een groepenverklaring.',
     logo: {
       src: '/brands/nen-3140.png',
       alt: 'NEN 3140 certificering logo',
