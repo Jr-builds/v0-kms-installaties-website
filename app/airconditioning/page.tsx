@@ -65,7 +65,7 @@ export default function AirconditioningPage() {
       <Navbar />
       <main id="main-content">
         <ServiceHero
-          title="Comfortabel binnenklimaat het hele jaar, STEK-gecertificeerd geïnstalleerd"
+          title="Comfortabel koelen én verwarmen met een energiezuinige airco."
           subtitle="Levering, installatie en onderhoud van A-merk airconditioning."
           imageKey="hero.airconditioning"
           textNamespace="airconditioning.hero"

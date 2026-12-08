@@ -19,7 +19,7 @@ import { serviceAreaInPhrase } from '@/lib/service-area'
 const dienstenCards = [
   { imageKey: 'elektra.huisinstallatie' as const, imageLabel: 'Foto: huisinstallatie nieuwbouw', title: 'Huisinstallaties (Nieuwbouw & Bestaande Bouw)', description: 'Complete elektrotechnische installaties voor nieuwbouw, renovatie en bestaande woningen. Veilig, vakkundig en volgens de nieuwste normen.' },
   { imageKey: 'elektra.renovatie' as const, imageLabel: 'Foto: renovatie bedrading', title: 'Renovatie & Verbouwingen', description: 'Wij vernieuwen bestaande installaties, vervangen oude bedrading en breiden uw elektra veilig uit tijdens renovaties en verbouwingen.' },
-  { imageKey: 'elektra.groepenkast' as const, imageLabel: 'Foto: groepenkast modern', title: 'Groepen- & Meterkasten', description: 'Vervangen oude groepenkast, automaat en aardlekbeveiliging, groepenverklaring' },
+  { imageKey: 'elektra.groepenkast' as const, imageLabel: 'Foto: groepenkast modern', title: 'Groepen- & Meterkasten', description: 'Vervanging, uitbreiding en modernisering van groepenkasten. Inclusief aardlekbeveiliging, extra groepen en veilige afwerking.' },
   { imageKey: 'elektra.verlichting' as const, imageLabel: 'Foto: LED verlichting interieur', title: 'Binnen- & Buitenverlichting', description: 'Energiezuinige LED-verlichting voor binnen en buiten. Van sfeerverlichting tot functionele verlichting voor woningen en bedrijven.' },
   { imageKey: 'elektra.keukenBadkamer' as const, imageLabel: 'Foto: elektra keuken badkamer', title: 'Elektra in Keuken & Badkamer', description: 'Veilige aansluitingen voor keukens en badkamers, inclusief kookgroepen, verlichting, stopcontacten en afzuiging.' },
   { imageKey: 'elektra.cameras' as const, imageLabel: 'Foto: camera bewaking systeem', title: 'Camerasystemen', description: "Professionele beveiligingscamera's voor woningen en bedrijven. Altijd zicht op uw eigendommen, waar u ook bent." },
@@ -54,7 +54,7 @@ export default function ElektraPage() {
       <main id="main-content">
         <ServiceHero
           title="Uw specialist in elektrotechnische installaties"
-          subtitle="NEN 3140 gecertificeerd. Bereikbaar van maandag tot zondag."
+          subtitle="Betrouwbare elektra voor woningen, kantoren en bedrijfspanden. Veilig geïnstalleerd, professioneel afgewerkt en snel uitgevoerd."
           imageKey="hero.elektra"
           textNamespace="elektra.hero"
           offerteDienst="elektra"
