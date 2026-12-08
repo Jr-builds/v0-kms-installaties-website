@@ -19,10 +19,12 @@ import type { SiteImageKey } from '@/lib/images'
 import { resolveImage } from '@/lib/supabase/site-images'
 import { resolveText } from '@/lib/supabase/site-texts'
 import { pageReviews } from '@/lib/reviews'
-import { pageMetadata } from '@/lib/metadata'
+import { pageMetadata, SITE_NAME, SITE_URL } from '@/lib/metadata'
 import { DEFAULT_HERO_SUBTITLE } from '@/lib/seasonal'
 import HeroPhoneButton from '@/components/hero-phone-button'
 import AudienceTiles from '@/components/audience-tiles'
+import { JsonLd } from '@/components/service-json-ld'
+import { BUSINESS_ID } from '@/lib/schema'
 import { serviceAreaInPhrase } from '@/lib/service-area'
 
 export const metadata: Metadata = pageMetadata.home
@@ -130,6 +132,16 @@ export default async function HomePage() {
 
   return (
     <>
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          '@id': `${SITE_URL}/#website`,
+          name: SITE_NAME,
+          url: `${SITE_URL}/`,
+          publisher: { '@id': BUSINESS_ID },
+        }}
+      />
       <Navbar />
       <main id="main-content">
         {/* HERO */}
