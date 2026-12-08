@@ -17,13 +17,13 @@ import { pageReviews } from '@/lib/reviews'
 import { serviceAreaInPhrase } from '@/lib/service-area'
 
 const dienstenCards = [
-  { imageKey: 'elektra.huisinstallatie' as const, imageLabel: 'Foto: huisinstallatie nieuwbouw', title: 'Huisinstallaties (Nieuwbouw & Bestaande Bouw)', description: 'Complete elektrische aanleg, stopcontacten, veiligheidscheck NEN' },
-  { imageKey: 'elektra.renovatie' as const, imageLabel: 'Foto: renovatie bedrading', title: 'Renovatie & Verbouwingen', description: 'Aanpassen bestaande installaties, leidingen frezen, oude bedrading vervangen' },
+  { imageKey: 'elektra.huisinstallatie' as const, imageLabel: 'Foto: huisinstallatie nieuwbouw', title: 'Huisinstallaties (Nieuwbouw & Bestaande Bouw)', description: 'Complete elektrotechnische installaties voor nieuwbouw, renovatie en bestaande woningen. Veilig, vakkundig en volgens de nieuwste normen.' },
+  { imageKey: 'elektra.renovatie' as const, imageLabel: 'Foto: renovatie bedrading', title: 'Renovatie & Verbouwingen', description: 'Wij vernieuwen bestaande installaties, vervangen oude bedrading en breiden uw elektra veilig uit tijdens renovaties en verbouwingen.' },
   { imageKey: 'elektra.groepenkast' as const, imageLabel: 'Foto: groepenkast modern', title: 'Groepen- & Meterkasten', description: 'Vervangen oude groepenkast, automaat en aardlekbeveiliging, groepenverklaring' },
-  { imageKey: 'elektra.verlichting' as const, imageLabel: 'Foto: LED verlichting interieur', title: 'Binnen- & Buitenverlichting', description: 'LED-verlichting, tuin- en gevelverlichting, slimme verlichting' },
-  { imageKey: 'elektra.keukenBadkamer' as const, imageLabel: 'Foto: elektra keuken badkamer', title: 'Elektra in Keuken & Badkamer', description: 'Voorbereidend elektrawerk, aansluitpunten kookplaat en oven' },
-  { imageKey: 'elektra.cameras' as const, imageLabel: 'Foto: camera bewaking systeem', title: 'Camerasystemen', description: 'Binnen- en buitencameras, Wifi/POE/NVR-systemen' },
-  { imageKey: 'elektra.storingen' as const, imageLabel: 'Foto: storingsmelding elektricien', title: 'Storingen & Onderhoud', description: 'Spoedstoringen, kortsluitingen opsporen, preventief onderhoud' },
+  { imageKey: 'elektra.verlichting' as const, imageLabel: 'Foto: LED verlichting interieur', title: 'Binnen- & Buitenverlichting', description: 'Energiezuinige LED-verlichting voor binnen en buiten. Van sfeerverlichting tot functionele verlichting voor woningen en bedrijven.' },
+  { imageKey: 'elektra.keukenBadkamer' as const, imageLabel: 'Foto: elektra keuken badkamer', title: 'Elektra in Keuken & Badkamer', description: 'Veilige aansluitingen voor keukens en badkamers, inclusief kookgroepen, verlichting, stopcontacten en afzuiging.' },
+  { imageKey: 'elektra.cameras' as const, imageLabel: 'Foto: camera bewaking systeem', title: 'Camerasystemen', description: "Professionele beveiligingscamera's voor woningen en bedrijven. Altijd zicht op uw eigendommen, waar u ook bent." },
+  { imageKey: 'elektra.storingen' as const, imageLabel: 'Foto: storingsmelding elektricien', title: 'Storingen & Onderhoud', description: 'Snel ter plaatse bij storingen, kortsluiting en stroomuitval. Ook voor periodiek onderhoud en veiligheidscontroles.' },
 ]
 
 const waaromItems = [
@@ -53,7 +53,7 @@ export default function ElektraPage() {
       <Navbar />
       <main id="main-content">
         <ServiceHero
-          title="Elektra die de eerste keer goed zit, voor particulier en bedrijf"
+          title="Uw specialist in elektrotechnische installaties"
           subtitle="NEN 3140 gecertificeerd. Bereikbaar van maandag tot zondag."
           imageKey="hero.elektra"
           textNamespace="elektra.hero"

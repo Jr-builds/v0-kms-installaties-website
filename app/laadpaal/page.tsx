@@ -22,14 +22,14 @@ const dienstenCards = [
     imageLabel: 'Foto: thuislaadpaal installatie',
     title: 'Laadpaal thuis',
     description:
-      'Installatie aan huis met veilige bekabeling, configuratie en uitleg bij oplevering. Ook met slim laden en koppeling aan zonnepanelen.',
+      'Veilige installatie van uw laadpaal aan huis. Inclusief controle van de meterkast, uitleg bij oplevering en koppeling met zonnepanelen indien gewenst.',
   },
   {
     imageKey: 'laadpaal.zakelijk' as const,
     imageLabel: 'Foto: zakelijke laadpaal parkeerplaats',
     title: 'Laadpaal zakelijk',
     description:
-      'Laadpalen voor bedrijf, VvE of parkeergarage, inclusief meerdere laadpunten en slimme stroomverdeling.',
+      'Complete laadoplossingen voor bedrijven, VvE\'s en wagenparken. Inclusief meerdere laadpunten, load balancing en slim energiebeheer.',
   },
   {
     imageKey: 'laadpaal.meterkast' as const,
@@ -42,7 +42,8 @@ const dienstenCards = [
     imageKey: 'laadpaal.onderhoud' as const,
     imageLabel: 'Foto: laadpaal onderhoud en storing',
     title: 'Onderhoud en storingen',
-    description: 'Hulp bij storingen, updates en periodieke controle van uw laadinstallatie.',
+    description:
+      'Onderhoud, software-updates en snelle hulp bij storingen aan uw laadpaal, zodat u altijd zorgeloos kunt laden.',
   },
 ]
 
@@ -110,8 +111,8 @@ export default function LaadpaalPage() {
       <Navbar />
       <main id="main-content">
         <ServiceHero
-          title="Laadpaal thuis of op kantoor, Zaptec Certified geïnstalleerd"
-          subtitle={`Advies, meterkast en installatie van Alfen en Zaptec laadpalen. Particulier en zakelijk ${serviceAreaInPhrase}.`}
+          title="Laadpaal professioneel geïnstalleerd bij u thuis of op kantoor"
+          subtitle={`Wij verzorgen de complete installatie van uw laadpaal, inclusief advies over de meterkast, extra groepen en de beste laadoplossing. Gecertificeerde installatie van Alfen- en Zaptec-laadpalen ${serviceAreaInPhrase}.`}
           imageKey="hero.laadpaal"
           textNamespace="laadpaal.hero"
           offerteDienst="laadpaal"

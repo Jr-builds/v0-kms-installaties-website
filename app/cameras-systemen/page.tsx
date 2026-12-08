@@ -15,11 +15,11 @@ import { ServiceJsonLd } from '@/components/service-json-ld'
 import { pageReviews } from '@/lib/reviews'
 
 const dienstenCards = [
-  { imageKey: 'camera.installatie' as const, imageLabel: 'Foto: camera bekabeling installatie', title: 'Installatie & montage', description: 'Bekabeling via Wifi/PoE/NVR, optimale zichtlijnen, recorders en monitoren' },
-  { imageKey: 'camera.inbedrijfstelling' as const, imageLabel: 'Foto: camera configuratie systeem', title: 'Inbedrijfstelling', description: 'Configuratie, bewegingsdetectie, privacy-masking, beeldkwaliteit testen' },
-  { imageKey: 'camera.levering' as const, imageLabel: 'Foto: camera assortiment buiten', title: 'Cameralevering', description: 'Binnen en buiten, diverse resoluties, complete beveiligingsoplossingen' },
-  { imageKey: 'camera.app' as const, imageLabel: 'Foto: smartphone app camera live', title: 'App-koppeling', description: 'Live meekijken op smartphone, gebruikersaccounts, uitleg gebruik' },
-  { imageKey: 'camera.onderhoud' as const, imageLabel: 'Foto: camera onderhoud reparatie', title: 'Storingen, reparaties & onderhoud', description: 'Diagnose beeldproblemen, jaarlijks onderhoud, systeemupdates' },
+  { imageKey: 'camera.installatie' as const, imageLabel: 'Foto: camera bekabeling installatie', title: 'Installatie & montage', description: 'Professionele installatie van camerasystemen, inclusief bekabeling, PoE-netwerk, recorder en optimale cameraposities voor maximale beveiliging.' },
+  { imageKey: 'camera.inbedrijfstelling' as const, imageLabel: 'Foto: camera configuratie systeem', title: 'Inbedrijfstelling', description: 'Complete configuratie van het camerasysteem, inclusief bewegingsdetectie, privacyzones, beeldkwaliteit en uitgebreide functietesten.' },
+  { imageKey: 'camera.levering' as const, imageLabel: 'Foto: camera assortiment buiten', title: 'Cameralevering', description: "Levering van hoogwaardige camerasystemen voor woningen en bedrijven. Keuze uit diverse camera's, recorders en complete beveiligingsoplossingen." },
+  { imageKey: 'camera.app' as const, imageLabel: 'Foto: smartphone app camera live', title: 'App-koppeling', description: 'Veilige app-koppeling voor live meekijken, terugkijken van opnames en het beheren van gebruikers en meldingen op afstand.' },
+  { imageKey: 'camera.onderhoud' as const, imageLabel: 'Foto: camera onderhoud reparatie', title: 'Storingen, reparaties & onderhoud', description: 'Snelle diagnose, reparatie en periodiek onderhoud van camerasystemen. Inclusief software-updates, controles en optimalisatie van de installatie.' },
 ]
 
 const waaromItems = [
@@ -50,7 +50,7 @@ export default function CamerasSystemenPage() {
       <main id="main-content">
         <ServiceHero
           title="Altijd zicht op uw pand, met oog voor privacy"
-          subtitle="Camerasystemen voor woning en bedrijf, inclusief app-koppeling en jaarlijks onderhoud."
+          subtitle="Wij leveren en installeren hoogwaardige camerasystemen voor woningen en bedrijven. Inclusief app-bediening, meldingen op afstand en professioneel onderhoud."
           imageKey="hero.cameras"
           textNamespace="cameras.hero"
           offerteDienst="cameras"
