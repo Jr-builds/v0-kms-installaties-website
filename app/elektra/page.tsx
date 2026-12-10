@@ -12,6 +12,7 @@ import MerkLogos from '@/components/merklogos'
 import Reviews from '@/components/reviews'
 import FAQ from '@/components/faq'
 import ClosingCTA from '@/components/closing-cta'
+import WerkgebiedLinks from '@/components/werkgebied-links'
 import { ServiceJsonLd } from '@/components/service-json-ld'
 import { pageReviews } from '@/lib/reviews'
 import { serviceAreaInPhrase } from '@/lib/service-area'
@@ -75,6 +76,7 @@ export default function ElektraPage() {
         <MerkLogos brands={['ABB', 'Hager', 'Alfen', 'Gira', 'Jung', 'Zaptec']} />
         <Reviews reviews={reviews} title="Klanten over ons elektrawerk" />
         <FAQ items={faqItems} namespace="elektra.faq" />
+        <WerkgebiedLinks dienst="elektricien" />
         <ClosingCTA primaryHref="/offerte?dienst=elektra" />
       </main>
       <Footer />
