@@ -33,8 +33,8 @@ export async function generateMetadata({ params }: ElektricienStadPageProps): Pr
   if (!stad) return {}
 
   return createPageMetadata({
-    title: `Elektricien in ${stad.name} | NEN 3140 Gecertificeerd`,
-    description: `Zoekt u een elektricien in ${stad.name}? KMS Installaties verzorgt elektra-installaties, groepenkasten, laadpalen en storingen. NEN 3140 gecertificeerd. Bereikbaar ${openingHoursDisplay}.`,
+    title: `Elektricien ${stad.name} | Groepenkast, storing & laadpaal`,
+    description: `Elektricien in ${stad.name} nodig? KMS Installaties uit Zwijndrecht vervangt groepenkasten, lost storingen op en installeert laadpalen. 5,0 op Google. Bereikbaar ${openingHoursDisplay}.`,
     path: `/elektricien/${stad.slug}`,
     imageKey: 'hero.elektra',
   })
