@@ -141,28 +141,28 @@ export const pageMetadata = {
     imageKey: 'hero.elektra',
   }),
   home: createPageMetadata({
-    title: `KMS Installaties | Elektra & Airconditioning ${serviceAreaInPhrase}`,
+    title: 'KMS Installaties Zwijndrecht | Elektricien, airco & laadpalen',
     description:
       `Vakkundige elektra, laadpalen, airconditioning, ventilatie, vastgoedbeheer en camerasystemen ${serviceAreaInPhrase}. Bereikbaar ma-zo 08:00-22:00. NEN 3140, STEK en VCA gecertificeerd.`,
     path: '/',
     imageKey: 'hero.home',
   }),
   elektra: createPageMetadata({
-    title: 'Elektra Installatie | NEN 3140 Gecertificeerd',
+    title: 'Elektricien | Groepenkast, installatie & storingen',
     description:
       `Complete elektrische installaties voor particulier en bedrijf ${serviceAreaInPhrase}. Groepenkasten, laadpalen en storingen. NEN-gecertificeerd met groepenverklaring.`,
     path: '/elektra',
     imageKey: 'hero.elektra',
   }),
   laadpaal: createPageMetadata({
-    title: 'Laadpaal Installeren | Zaptec Certified',
+    title: 'Laadpaal laten installeren | Thuis en zakelijk',
     description:
       `Laadpaal installatie thuis of op kantoor ${serviceAreaInPhrase}. Advies over meterkast, slim laden en installatie van Alfen en Zaptec laadpalen. NEN-gecertificeerd.`,
     path: '/laadpaal',
     imageKey: 'hero.laadpaal',
   }),
   airconditioning: createPageMetadata({
-    title: 'Airconditioning Installatie & Onderhoud | STEK-gecertificeerd',
+    title: 'Airco laten installeren | Levering, montage & onderhoud',
     description:
       `STEK-gecertificeerde airco-installatie en onderhoud met A-merken zoals Mitsubishi, Daikin en LG. Particulier en zakelijk ${serviceAreaInPhrase}.`,
     path: '/airconditioning',

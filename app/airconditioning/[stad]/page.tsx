@@ -33,8 +33,8 @@ export async function generateMetadata({ params }: AirconditioningStadPageProps)
   if (!stad) return {}
 
   return createPageMetadata({
-    title: `Airco in ${stad.name} | STEK-gecertificeerd`,
-    description: `Airco kopen en laten installeren in ${stad.name}? KMS Installaties levert en installeert A-merk airconditioning. STEK-gecertificeerd. Bereikbaar ${openingHoursDisplay}.`,
+    title: `Airco ${stad.name} | Levering, installatie & onderhoud`,
+    description: `Airco laten installeren in ${stad.name}? KMS Installaties uit Zwijndrecht levert en monteert A-merk airco's voor koelen en verwarmen. 5,0 op Google. Bereikbaar ${openingHoursDisplay}.`,
     path: `/airconditioning/${stad.slug}`,
     imageKey: 'hero.airconditioning',
   })
