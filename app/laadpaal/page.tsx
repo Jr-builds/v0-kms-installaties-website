@@ -12,6 +12,7 @@ import MerkLogos from '@/components/merklogos'
 import Reviews from '@/components/reviews'
 import FAQ from '@/components/faq'
 import ClosingCTA from '@/components/closing-cta'
+import WerkgebiedLinks from '@/components/werkgebied-links'
 import { ServiceJsonLd } from '@/components/service-json-ld'
 import { pageReviews } from '@/lib/reviews'
 import { serviceAreaInPhrase } from '@/lib/service-area'
@@ -135,6 +136,7 @@ export default function LaadpaalPage() {
         <MerkLogos brands={['Alfen', 'Zaptec', 'ABB', 'Hager']} />
         <Reviews reviews={reviews} title="Klanten over onze laadpaal installaties" />
         <FAQ items={faqItems} namespace="laadpaal.faq" />
+        <WerkgebiedLinks dienst="elektricien" />
         <ClosingCTA primaryHref="/offerte?dienst=laadpaal" />
       </main>
       <Footer />

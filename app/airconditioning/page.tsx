@@ -12,6 +12,7 @@ import MerkLogos from '@/components/merklogos'
 import Reviews from '@/components/reviews'
 import FAQ from '@/components/faq'
 import ClosingCTA from '@/components/closing-cta'
+import WerkgebiedLinks from '@/components/werkgebied-links'
 import IsdeCallout from '@/components/isde-callout'
 import { ServiceJsonLd } from '@/components/service-json-ld'
 import { pageReviews } from '@/lib/reviews'
@@ -92,6 +93,7 @@ export default function AirconditioningPage() {
         <MerkLogos brands={['Mitsubishi Heavy', 'Daikin', 'LG', 'Mitsubishi Electric']} />
         <Reviews reviews={reviews} title="Klanten over onze airco installaties" />
         <FAQ items={faqItems} namespace="airconditioning.faq" />
+        <WerkgebiedLinks dienst="airconditioning" />
         <ClosingCTA primaryHref="/offerte?dienst=airconditioning" />
       </main>
       <Footer />
