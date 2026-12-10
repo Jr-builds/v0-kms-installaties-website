@@ -37,6 +37,25 @@ export const businessInfo = {
   },
 } as const
 
+/** Oprichters zoals vermeld op /over-ons. */
+export const founderNames = ['Kerem Sen', 'Mevlüt Sümer'] as const
+
+/** Google Maps-vermelding van het bedrijf. */
+export const businessMapUrl = trustLinks.googleReviews.href
+
+/**
+ * Coordinaten van de vestiging, gelezen uit de pin (`!3d<lat>!4d<lng>`)
+ * in de Google Maps-URL. Geeft `null` als de URL geen pin bevat.
+ */
+export function getBusinessGeo(): { latitude: number; longitude: number } | null {
+  const match = /!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/.exec(businessMapUrl)
+  if (!match) return null
+  const latitude = Number(match[1])
+  const longitude = Number(match[2])
+  if (!Number.isFinite(latitude) || !Number.isFinite(longitude)) return null
+  return { latitude, longitude }
+}
+
 export function formatBusinessAddress(): string {
   const { streetAddress, postalCode, addressLocality } = businessInfo.address
   return `${streetAddress}, ${postalCode} ${addressLocality}`
