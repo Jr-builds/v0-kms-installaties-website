@@ -23,6 +23,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
+    {
+      url: `${SITE_URL}/groepenkast-vervangen`,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/storing-elektricien`,
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
     { url: `${SITE_URL}/projecten`, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${SITE_URL}/over-ons`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/contact`, changeFrequency: 'monthly', priority: 0.7 },
