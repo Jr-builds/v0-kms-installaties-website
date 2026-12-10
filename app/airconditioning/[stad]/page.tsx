@@ -9,6 +9,9 @@ import Reviews from '@/components/reviews'
 import ClosingCTA from '@/components/closing-cta'
 import StadChips from '@/components/stad-chips'
 import StadDienstKeuze from '@/components/stad-dienst-keuze'
+import StadJsonLd from '@/components/stad-json-ld'
+import StadLokaleInhoud from '@/components/stad-lokale-inhoud'
+import FAQ from '@/components/faq'
 import EditableImage from '@/components/cms/editable-image'
 import { Button } from '@/components/ui/button'
 import HeroPhoneButton from '@/components/hero-phone-button'
@@ -18,6 +21,7 @@ import { createPageMetadata } from '@/lib/metadata'
 import { buildOfferteHref } from '@/lib/offerte'
 import { getAllStadSlugs, getStadBySlug } from '@/lib/steden'
 import { openingHoursDisplay } from '@/lib/business'
+import { getStadDienstContent, getStadProjects } from '@/lib/stad-content'
 
 interface AirconditioningStadPageProps {
   params: Promise<{ stad: string }>
@@ -62,9 +66,12 @@ export default async function AirconditioningStadPage({ params }: Airconditionin
 
   const heroImage = await resolveImage('hero.airconditioning')
   const offerteHref = buildOfferteHref('airconditioning', stad.name)
+  const lokaleInhoud = getStadDienstContent(stad.slug, 'airconditioning')
+  const lokaleProjecten = lokaleInhoud ? getStadProjects(stad.name, 'airconditioning') : []
 
   return (
     <>
+      <StadJsonLd stad={stad} dienst="airconditioning" faqItems={lokaleInhoud?.faq} />
       <Navbar />
       <main id="main-content">
         <section className="hero-navy py-16 sm:py-24">
@@ -130,6 +137,8 @@ export default async function AirconditioningStadPage({ params }: Airconditionin
           </div>
         </section>
 
+        {lokaleInhoud && <StadLokaleInhoud content={lokaleInhoud} projects={lokaleProjecten} />}
+
         <WaaromKMS items={waaromItems} />
 
         <section className="bg-kms-light py-16 sm:py-20">
@@ -145,6 +154,14 @@ export default async function AirconditioningStadPage({ params }: Airconditionin
         </section>
 
         <Reviews reviews={pageReviews.airconditioning} title="Klanten over onze airco-installaties" />
+
+        {lokaleInhoud && (
+          <FAQ
+            items={lokaleInhoud.faq}
+            title={lokaleInhoud.faqTitle}
+            namespace={`stad.airconditioning.${stad.slug}.faq`}
+          />
+        )}
 
         <ClosingCTA
           title={`Airco nodig in ${stad.name}?`}
