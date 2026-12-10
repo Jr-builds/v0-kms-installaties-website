@@ -1,9 +1,18 @@
-import { btwId, businessInfo, kvkNumber } from '@/lib/business'
+import {
+  btwId,
+  businessInfo,
+  businessMapUrl,
+  founderNames,
+  getBusinessGeo,
+  kvkNumber,
+} from '@/lib/business'
 import { BUSINESS_ID } from '@/lib/schema'
 import { serviceAreaProvinces } from '@/lib/service-area'
 import { trustLinks } from '@/lib/trust-links'
 
 export default async function StructuredData() {
+  const geo = getBusinessGeo()
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': ['LocalBusiness', 'Electrician', 'HVACBusiness'],
@@ -24,6 +33,20 @@ export default async function StructuredData() {
       addressRegion: businessInfo.address.addressRegion,
       addressCountry: businessInfo.address.addressCountry,
     },
+    ...(geo
+      ? {
+          geo: {
+            '@type': 'GeoCoordinates' as const,
+            latitude: geo.latitude,
+            longitude: geo.longitude,
+          },
+        }
+      : {}),
+    hasMap: businessMapUrl,
+    founder: founderNames.map((name) => ({
+      '@type': 'Person' as const,
+      name,
+    })),
     openingHoursSpecification: [
       {
         '@type': 'OpeningHoursSpecification',
