@@ -10,7 +10,7 @@ import {
 interface ContactInfoProps {
   /** Short label for hours row (contact page). */
   hoursVariant?: 'short' | 'long'
-  /** Show "Ook voor spoedmeldingen" under hours. */
+  /** Show "Bij storingen altijd bereikbaar" under hours. */
   showSpoedNote?: boolean
 }
 
@@ -71,7 +71,7 @@ export default function ContactInfo({
           <div className="text-sm font-semibold text-gray-800">Bereikbaar</div>
           <div className="text-sm text-gray-500">{hours}</div>
           {showSpoedNote ? (
-            <div className="mt-0.5 text-xs text-gray-500">Ook voor spoedmeldingen</div>
+            <div className="mt-0.5 text-xs text-gray-500">Bij storingen altijd bereikbaar</div>
           ) : null}
         </div>
       </li>
