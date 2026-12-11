@@ -23,7 +23,7 @@ export const werkwijzeSteps: WerkwijzeStep[] = [
     icon: CalendarClock,
     title: 'Installatie op uw moment',
     description:
-      'We plannen het werk op een tijdstip dat u past. Bereikbaar ma-zo 08:00-22:00, ook buiten kantooruren.',
+      'We plannen het werk op een tijdstip dat u past. Bereikbaar ma-zo 07:00-20:00, bij storingen ook daarbuiten.',
   },
   {
     icon: CircleCheckBig,

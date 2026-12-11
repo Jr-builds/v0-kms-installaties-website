@@ -60,7 +60,7 @@ const waaromItems = [
   {
     title: '7 dagen per week bereikbaar',
     description:
-      'Bereikbaar van 08:00 tot 22:00 uur voor advies, installatie en storingen in Zuid-Holland, Brabant, Zeeland en regio Utrecht.',
+      'Bereikbaar van 07:00 tot 20:00 uur voor advies en installatie in Zuid-Holland, Brabant, Zeeland en regio Utrecht. Bij storingen ook buiten die tijden.',
   },
 ]
 
