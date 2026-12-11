@@ -67,17 +67,23 @@ export function formatBusinessAddress(): string {
   return `${streetAddress}, ${postalCode} ${addressLocality}`
 }
 
-/** Met de bedrijfsnaam erbij komt Google Maps uit op de vermelding van het bedrijf. */
-function getGoogleMapsQuery(): string {
-  return encodeURIComponent(`${businessInfo.name}, ${formatBusinessAddress()}`)
-}
-
+/**
+ * Kaart en routelink wijzen naar de vaste vermelding in Google Maps, los van
+ * hoe het adres geschreven is. Een zoekopdracht op het adres met toevoeging
+ * komt in Google Maps niet betrouwbaar op het juiste pand uit.
+ */
 export function getGoogleMapsUrl(): string {
-  return `https://maps.google.com/?q=${getGoogleMapsQuery()}`
+  const match = /!1s0x[0-9a-f]+:(0x[0-9a-f]+)/i.exec(businessMapUrl)
+  if (!match) return businessMapUrl
+  return `https://www.google.com/maps?cid=${BigInt(match[1]).toString()}`
 }
 
 export function getGoogleMapsEmbedUrl(): string {
-  return `https://www.google.com/maps?q=${getGoogleMapsQuery()}&output=embed`
+  const geo = getBusinessGeo()
+  const query = geo
+    ? `${geo.latitude},${geo.longitude}`
+    : encodeURIComponent(`${businessInfo.address.postalCode} ${businessInfo.address.addressLocality}`)
+  return `https://www.google.com/maps?q=${query}&z=15&output=embed`
 }
 
 export const phoneDisplay = '078 203 28 58'
