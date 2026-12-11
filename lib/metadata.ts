@@ -238,4 +238,18 @@ export const pageMetadata = {
     path: '/algemene-voorwaarden',
     imageKey: 'hero.home',
   }),
+  groepenkastVervangen: createPageMetadata({
+    title: 'Groepenkast vervangen of uitbreiden | KMS Installaties',
+    description:
+      'Uw groepenkast vervangen of uitbreiden, 1-fase of 3-fase? KMS Installaties uit Zwijndrecht adviseert en monteert. Vraag vrijblijvend een offerte aan.',
+    path: '/groepenkast-vervangen',
+    imageKey: 'elektra.groepenkast',
+  }),
+  storingElektricien: createPageMetadata({
+    title: 'Storing elektricien: stroomuitval, aardlek of kortsluiting | KMS Installaties',
+    description:
+      'Stroomuitval, een aardlekschakelaar die uitvalt of kortsluiting? Lees wat u zelf kunt controleren en wanneer u een elektricien van KMS Installaties belt.',
+    path: '/storing-elektricien',
+    imageKey: 'elektra.storingen',
+  }),
 } as const
