@@ -38,7 +38,7 @@ const faqItems = [
   { question: 'Is een WTW-installatie subsidiabel?', answer: 'Ja, via de ISDE-regeling. De hoogte van de subsidie hangt af van uw situatie. Wij adviseren u hier graag gratis over.' },
   { question: 'Hoe vaak moet ventilatie onderhouden worden?', answer: 'Minimaal een keer per jaar voor optimale werking. Filters moeten regelmatig vervangen worden om luchtkwaliteit en energieverbruik op peil te houden.' },
   { question: 'Wat kost een WTW-installatie?', answer: 'Dit hangt af van uw woning en de gewenste oplossing. Vraag een vrijblijvende offerte aan via ons contactformulier.' },
-  { question: 'Komen jullie ook voor kleine storingen?', answer: 'Ja, ook voor onderhoud en kleine reparaties zijn wij bereikbaar. Wij zijn beschikbaar van maandag tot zondag 07:00-20:00.' },
+  { question: 'Komen jullie ook voor kleine storingen?', answer: 'Ja, ook voor onderhoud en kleine reparaties zijn wij bereikbaar. Wij zijn beschikbaar van maandag tot zondag 07:00-20:00. Bij storingen kunt u ons ook buiten die tijden bellen.' },
 ]
 
 export default function VentilatiePage() {
