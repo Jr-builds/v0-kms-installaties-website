@@ -28,7 +28,7 @@ const dienstenCards = [
 
 const waaromItems = [
   { title: 'NEN 3140 gecertificeerd', description: 'Wettelijk vereist voor elektrische installaties. Elke installatie wordt gekeurd en geleverd met een groepenverklaring.' },
-  { title: 'Ma-Zo 08:00-22:00 bereikbaar', description: 'Ook voor spoedmeldingen en storingen buiten kantooruren.' },
+  { title: 'Ma-Zo 07:00-20:00 bereikbaar', description: 'Bij spoedmeldingen en storingen ook buiten die tijden.' },
   { title: '200+ afgeronde elektraprojecten', description: `Van nieuwbouw tot renovatie, particulier en zakelijk ${serviceAreaInPhrase}.` },
 ]
 
@@ -37,7 +37,7 @@ const reviews = pageReviews.elektra
 const faqItems = [
   { question: 'Hebben jullie een NEN-certificering?', answer: 'Ja, wij zijn NEN 3140 gecertificeerd. Dit is wettelijk vereist voor elektrische installaties en biedt u de zekerheid dat het werk veilig en correct wordt uitgevoerd.' },
   { question: 'Hoe lang duurt een groepenkast vervanging?', answer: 'Gemiddeld een halve tot hele werkdag, afhankelijk van de omvang van de installatie en het aantal groepen.' },
-  { question: "Komen jullie ook 's avonds of in het weekend?", answer: 'Ja, wij zijn bereikbaar van maandag tot zondag 08:00-22:00, ook voor spoedmeldingen en storingen buiten kantooruren.' },
+  { question: "Komen jullie ook 's avonds of in het weekend?", answer: 'Ja, wij zijn bereikbaar van maandag tot zondag 07:00-20:00. Bij spoedmeldingen en storingen kunt u ons ook buiten die tijden bellen.' },
   { question: 'Leveren jullie een groepenverklaring?', answer: 'Ja, standaard bij elke installatie. Een groepenverklaring is wettelijk verplicht en toont aan dat de installatie voldoet aan de NEN-norm.' },
 ]
 

@@ -88,7 +88,7 @@ export const defaultMetadata: Metadata = {
     template: '%s | KMS Installaties',
   },
   description:
-    `KMS Installaties: vakkundige elektra, laadpalen, airconditioning, ventilatie, vastgoedbeheer en camerasystemen ${serviceAreaInPhrase}. Bereikbaar ma-zo 08:00-22:00. NEN 3140, STEK en VCA gecertificeerd.`,
+    `KMS Installaties: vakkundige elektra, laadpalen, airconditioning, ventilatie, vastgoedbeheer en camerasystemen ${serviceAreaInPhrase}. Bereikbaar ma-zo 07:00-20:00. NEN 3140, STEK en VCA gecertificeerd.`,
   keywords: [
     'elektra installatie',
     'laadpaal installeren',
@@ -143,7 +143,7 @@ export const pageMetadata = {
   home: createPageMetadata({
     title: 'KMS Installaties Zwijndrecht | Elektricien, airco & laadpalen',
     description:
-      `Vakkundige elektra, laadpalen, airconditioning, ventilatie, vastgoedbeheer en camerasystemen ${serviceAreaInPhrase}. Bereikbaar ma-zo 08:00-22:00. NEN 3140, STEK en VCA gecertificeerd.`,
+      `Vakkundige elektra, laadpalen, airconditioning, ventilatie, vastgoedbeheer en camerasystemen ${serviceAreaInPhrase}. Bereikbaar ma-zo 07:00-20:00. NEN 3140, STEK en VCA gecertificeerd.`,
     path: '/',
     imageKey: 'hero.home',
   }),
@@ -206,7 +206,7 @@ export const pageMetadata = {
   contact: createPageMetadata({
     title: 'Contact & Storingsmelding | 078 203 28 58',
     description:
-      'Storingsmelding, vragen of spoed? Bel 078 203 28 58. Bereikbaar ma-zo 08:00-22:00. Voltastraat 6A, Zwijndrecht.',
+      'Storingsmelding, vragen of spoed? Bel 078 203 28 58. Bereikbaar ma-zo 07:00-20:00, bij storingen altijd. Voltastraat 6 62-A, Zwijndrecht.',
     path: '/contact',
     imageKey: 'hero.home',
   }),

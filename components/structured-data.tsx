@@ -2,13 +2,13 @@ import {
   btwId,
   businessInfo,
   businessMapUrl,
+  businessProfileUrls,
   founderNames,
   getBusinessGeo,
   kvkNumber,
 } from '@/lib/business'
 import { BUSINESS_ID } from '@/lib/schema'
 import { serviceAreaProvinces } from '@/lib/service-area'
-import { trustLinks } from '@/lib/trust-links'
 
 export default async function StructuredData() {
   const geo = getBusinessGeo()
@@ -65,7 +65,7 @@ export default async function StructuredData() {
         name: city,
       })),
     ],
-    sameAs: [businessInfo.googleRating.url, trustLinks.werkspot.href],
+    sameAs: [businessInfo.googleRating.url, ...businessProfileUrls],
   }
 
   return (

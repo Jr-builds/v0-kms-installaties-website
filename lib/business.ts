@@ -8,7 +8,7 @@ export const businessInfo = {
   telephone: '+31782032858',
   email: 'info@kmsinstallaties.nl',
   address: {
-    streetAddress: 'Voltastraat 6A',
+    streetAddress: 'Voltastraat 6 62-A',
     postalCode: '3335 KK',
     addressLocality: 'Zwijndrecht',
     addressRegion: 'Zuid-Holland',
@@ -24,8 +24,8 @@ export const businessInfo = {
       'Saturday',
       'Sunday',
     ] as const,
-    opens: '08:00',
-    closes: '22:00',
+    opens: '07:00',
+    closes: '20:00',
   },
   areaServedCities: getStadNames(),
   logo: '/KMS-Logo.png',
@@ -39,6 +39,12 @@ export const businessInfo = {
 
 /** Oprichters zoals vermeld op /over-ons. */
 export const founderNames = ['Kerem Sen', 'Mevlüt Sümer'] as const
+
+/** Openbare profielen van het bedrijf buiten de eigen site. */
+export const businessProfileUrls = [
+  'https://www.instagram.com/kmsinstallaties',
+  'https://trustoo.nl/zuid-holland/zwijndrecht/elektricien/kms-installaties/',
+] as const
 
 /** Google Maps-vermelding van het bedrijf. */
 export const businessMapUrl = trustLinks.googleReviews.href
@@ -61,12 +67,17 @@ export function formatBusinessAddress(): string {
   return `${streetAddress}, ${postalCode} ${addressLocality}`
 }
 
+/** Met de bedrijfsnaam erbij komt Google Maps uit op de vermelding van het bedrijf. */
+function getGoogleMapsQuery(): string {
+  return encodeURIComponent(`${businessInfo.name}, ${formatBusinessAddress()}`)
+}
+
 export function getGoogleMapsUrl(): string {
-  return `https://maps.google.com/?q=${encodeURIComponent(formatBusinessAddress())}`
+  return `https://maps.google.com/?q=${getGoogleMapsQuery()}`
 }
 
 export function getGoogleMapsEmbedUrl(): string {
-  return `https://www.google.com/maps?q=${encodeURIComponent(formatBusinessAddress())}&output=embed`
+  return `https://www.google.com/maps?q=${getGoogleMapsQuery()}&output=embed`
 }
 
 export const phoneDisplay = '078 203 28 58'
@@ -76,8 +87,8 @@ export const whatsAppHref = 'https://wa.me/31782032858'
 /** Productie-ontvanger; live verzending gebruikt OFFERTE_RECIPIENT_EMAIL (issue #9). */
 export const offerteRecipientEmail = businessInfo.email
 
-export const openingHoursDisplay = 'Ma-zo 08:00-22:00'
-export const openingHoursLongDisplay = 'Maandag t/m zondag, 08:00-22:00'
+export const openingHoursDisplay = 'Ma-zo 07:00-20:00'
+export const openingHoursLongDisplay = 'Maandag t/m zondag, 07:00-20:00'
 
 /** KvK-inschrijving (publiek register) */
 export const kvkNumber = '99237075'

@@ -1,6 +1,14 @@
+import { businessInfo } from '@/lib/business'
+
 const TIMEZONE = 'Europe/Amsterdam'
-const OPENS_MINUTES = 8 * 60
-const CLOSES_MINUTES = 22 * 60
+const OPENS_AT = businessInfo.openingHours.opens
+const OPENS_MINUTES = toMinutes(OPENS_AT)
+const CLOSES_MINUTES = toMinutes(businessInfo.openingHours.closes)
+
+function toMinutes(time: string): number {
+  const [hours, minutes] = time.split(':').map(Number)
+  return hours * 60 + minutes
+}
 
 export interface AvailabilityStatus {
   isOpen: boolean
@@ -29,8 +37,8 @@ export function getAvailabilityStatus(now = new Date()): AvailabilityStatus {
   }
 
   if (minutes < OPENS_MINUTES) {
-    return { isOpen: false, label: 'Vandaag vanaf 08:00 bereikbaar' }
+    return { isOpen: false, label: `Vandaag vanaf ${OPENS_AT} bereikbaar` }
   }
 
-  return { isOpen: false, label: 'Morgen vanaf 08:00 bereikbaar' }
+  return { isOpen: false, label: `Morgen vanaf ${OPENS_AT} bereikbaar` }
 }
