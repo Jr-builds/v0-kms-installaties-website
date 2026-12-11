@@ -16,12 +16,12 @@ import { pageReviews } from '@/lib/reviews'
 import { serviceAreaInPhrase } from '@/lib/service-area'
 
 const dienstenCards = [
-  { imageKey: 'vastgoed.onderhoud' as const, imageLabel: 'Foto: technisch onderhoud gebouw', title: 'Algemeen technisch onderhoud', description: 'Dagelijks klein onderhoud, vaste controlerondes' },
-  { imageKey: 'vastgoed.renovatie' as const, imageLabel: 'Foto: renovatie elektra installatie', title: 'Renovatie & herstel', description: 'Herstel elektrische installaties, reparaties ventilatie' },
-  { imageKey: 'vastgoed.storingen' as const, imageLabel: 'Foto: storingsmelding snelle respons', title: 'Storingen & spoed', description: 'Snelle respons, tijdelijke noodoplossingen' },
-  { imageKey: 'vastgoed.inspectie' as const, imageLabel: 'Foto: technische inspectie rapport', title: 'Inspectie & rapportage', description: 'Technische inspecties, onderhoudsrapporten, actiepuntenlijst' },
-  { imageKey: 'vastgoed.periodiek' as const, imageLabel: 'Foto: periodiek onderhoud installaties', title: 'Periodiek onderhoud', description: 'Terugkerende beurten, controle kritieke installaties' },
-  { imageKey: 'vastgoed.projecten' as const, imageLabel: 'Foto: coördinatie kleine projecten', title: 'Coördinatie van kleine projecten', description: 'Aansturing werkzaamheden namens eigenaar, communicatie bewoners' },
+  { imageKey: 'vastgoed.onderhoud' as const, imageLabel: 'Foto: technisch onderhoud gebouw', title: 'Algemeen technisch onderhoud', description: "Dagelijks technisch onderhoud aan woningen, VvE's en bedrijfspanden. Preventieve controles en snelle service." },
+  { imageKey: 'vastgoed.renovatie' as const, imageLabel: 'Foto: renovatie elektra installatie', title: 'Renovatie & herstel', description: 'Herstel en renovatie van elektrotechnische en technische installaties. Vakkundig uitgevoerd met minimale overlast.' },
+  { imageKey: 'vastgoed.storingen' as const, imageLabel: 'Foto: storingsmelding snelle respons', title: 'Storingen & spoed', description: 'Snelle hulp bij technische storingen en spoedreparaties. Wij zorgen voor een veilige en duurzame oplossing.' },
+  { imageKey: 'vastgoed.inspectie' as const, imageLabel: 'Foto: technische inspectie rapport', title: 'Inspectie & rapportage', description: 'Technische inspecties, rapportages en onderhoudsadviezen voor een veilige en betrouwbare installatie.' },
+  { imageKey: 'vastgoed.periodiek' as const, imageLabel: 'Foto: periodiek onderhoud installaties', title: 'Periodiek onderhoud', description: 'Periodieke controles en preventief onderhoud om storingen te voorkomen en installaties in topconditie te houden.' },
+  { imageKey: 'vastgoed.projecten' as const, imageLabel: 'Foto: coördinatie kleine projecten', title: 'Coördinatie van kleine projecten', description: 'Coördinatie van kleine technische projecten, inclusief planning, communicatie en kwaliteitscontrole.' },
 ]
 
 const waaromItems = [

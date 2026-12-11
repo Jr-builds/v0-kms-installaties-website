@@ -17,17 +17,17 @@ import { pageReviews } from '@/lib/reviews'
 import { serviceAreaInPhrase } from '@/lib/service-area'
 
 const dienstenCards = [
-  { imageKey: 'elektra.huisinstallatie' as const, imageLabel: 'Foto: huisinstallatie nieuwbouw', title: 'Huisinstallaties (Nieuwbouw & Bestaande Bouw)', description: 'Complete elektrische aanleg, stopcontacten, veiligheidscheck NEN' },
-  { imageKey: 'elektra.renovatie' as const, imageLabel: 'Foto: renovatie bedrading', title: 'Renovatie & Verbouwingen', description: 'Aanpassen bestaande installaties, leidingen frezen, oude bedrading vervangen' },
-  { imageKey: 'elektra.groepenkast' as const, imageLabel: 'Foto: groepenkast modern', title: 'Groepen- & Meterkasten', description: 'Vervangen oude groepenkast, automaat en aardlekbeveiliging, groepenverklaring' },
-  { imageKey: 'elektra.verlichting' as const, imageLabel: 'Foto: LED verlichting interieur', title: 'Binnen- & Buitenverlichting', description: 'LED-verlichting, tuin- en gevelverlichting, slimme verlichting' },
-  { imageKey: 'elektra.keukenBadkamer' as const, imageLabel: 'Foto: elektra keuken badkamer', title: 'Elektra in Keuken & Badkamer', description: 'Voorbereidend elektrawerk, aansluitpunten kookplaat en oven' },
-  { imageKey: 'elektra.cameras' as const, imageLabel: 'Foto: camera bewaking systeem', title: 'Camerasystemen', description: 'Binnen- en buitencameras, Wifi/POE/NVR-systemen' },
-  { imageKey: 'elektra.storingen' as const, imageLabel: 'Foto: storingsmelding elektricien', title: 'Storingen & Onderhoud', description: 'Spoedstoringen, kortsluitingen opsporen, preventief onderhoud' },
+  { imageKey: 'elektra.huisinstallatie' as const, imageLabel: 'Foto: huisinstallatie nieuwbouw', title: 'Huisinstallaties (Nieuwbouw & Bestaande Bouw)', description: 'Complete elektrotechnische installaties voor nieuwbouw, renovatie en bestaande woningen. Veilig, vakkundig en volgens de nieuwste normen.' },
+  { imageKey: 'elektra.renovatie' as const, imageLabel: 'Foto: renovatie bedrading', title: 'Renovatie & Verbouwingen', description: 'Wij vernieuwen bestaande installaties, vervangen oude bedrading en breiden uw elektra veilig uit tijdens renovaties en verbouwingen.' },
+  { imageKey: 'elektra.groepenkast' as const, imageLabel: 'Foto: groepenkast modern', title: 'Groepen- & Meterkasten', description: 'Vervanging, uitbreiding en modernisering van groepenkasten. Inclusief aardlekbeveiliging, extra groepen en veilige afwerking.' },
+  { imageKey: 'elektra.verlichting' as const, imageLabel: 'Foto: LED verlichting interieur', title: 'Binnen- & Buitenverlichting', description: 'Energiezuinige LED-verlichting voor binnen en buiten. Van sfeerverlichting tot functionele verlichting voor woningen en bedrijven.' },
+  { imageKey: 'elektra.keukenBadkamer' as const, imageLabel: 'Foto: elektra keuken badkamer', title: 'Elektra in Keuken & Badkamer', description: 'Veilige aansluitingen voor keukens en badkamers, inclusief kookgroepen, verlichting, stopcontacten en afzuiging.' },
+  { imageKey: 'elektra.cameras' as const, imageLabel: 'Foto: camera bewaking systeem', title: 'Camerasystemen', description: "Professionele beveiligingscamera's voor woningen en bedrijven. Altijd zicht op uw eigendommen, waar u ook bent." },
+  { imageKey: 'elektra.storingen' as const, imageLabel: 'Foto: storingsmelding elektricien', title: 'Storingen & Onderhoud', description: 'Snel ter plaatse bij storingen, kortsluiting en stroomuitval. Ook voor periodiek onderhoud en veiligheidscontroles.' },
 ]
 
 const waaromItems = [
-  { title: 'NEN 3140 gecertificeerd', description: 'Wettelijk vereist voor elektrische installaties. Elke installatie wordt gekeurd en geleverd met een groepenverklaring.' },
+  { title: 'Volgens NEN 1010 en NEN 3140', description: 'Wij leggen installaties aan volgens NEN 1010 en werken veilig volgens NEN 3140. Bij oplevering controleren wij de installatie en u krijgt een groepenverklaring.' },
   { title: 'Ma-Zo 07:00-20:00 bereikbaar', description: 'Bij spoedmeldingen en storingen ook buiten die tijden.' },
   { title: '200+ afgeronde elektraprojecten', description: `Van nieuwbouw tot renovatie, particulier en zakelijk ${serviceAreaInPhrase}.` },
 ]
@@ -35,10 +35,10 @@ const waaromItems = [
 const reviews = pageReviews.elektra
 
 const faqItems = [
-  { question: 'Hebben jullie een NEN-certificering?', answer: 'Ja, wij zijn NEN 3140 gecertificeerd. Dit is wettelijk vereist voor elektrische installaties en biedt u de zekerheid dat het werk veilig en correct wordt uitgevoerd.' },
+  { question: 'Hebben jullie een NEN-certificering?', answer: 'Wij werken volgens NEN 3140, de norm voor veilig werken aan elektrische installaties en voor het beheer en de inspectie ervan. Nieuwe installaties leggen wij aan volgens NEN 1010. Dat is de norm waar de bouwregels naar verwijzen.' },
   { question: 'Hoe lang duurt een groepenkast vervanging?', answer: 'Gemiddeld een halve tot hele werkdag, afhankelijk van de omvang van de installatie en het aantal groepen.' },
   { question: "Komen jullie ook 's avonds of in het weekend?", answer: 'Ja, wij zijn bereikbaar van maandag tot zondag 07:00-20:00. Bij spoedmeldingen en storingen kunt u ons ook buiten die tijden bellen.' },
-  { question: 'Leveren jullie een groepenverklaring?', answer: 'Ja, standaard bij elke installatie. Een groepenverklaring is wettelijk verplicht en toont aan dat de installatie voldoet aan de NEN-norm.' },
+  { question: 'Leveren jullie een groepenverklaring?', answer: 'Ja, bij elke installatie krijgt u een groepenverklaring. Daarop staat welke groepen er in uw meterkast zitten en wat erop is aangesloten. Of de installatie veilig is en voldoet aan NEN 1010, blijkt uit de controle en de metingen bij oplevering.' },
 ]
 
 export default function ElektraPage() {
@@ -53,8 +53,8 @@ export default function ElektraPage() {
       <Navbar />
       <main id="main-content">
         <ServiceHero
-          title="Elektra die de eerste keer goed zit, voor particulier en bedrijf"
-          subtitle="NEN 3140 gecertificeerd. Bereikbaar van maandag tot zondag."
+          title="Uw specialist in elektrotechnische installaties"
+          subtitle="Betrouwbare elektra voor woningen, kantoren en bedrijfspanden. Veilig geïnstalleerd, professioneel afgewerkt en snel uitgevoerd."
           imageKey="hero.elektra"
           textNamespace="elektra.hero"
           offerteDienst="elektra"
