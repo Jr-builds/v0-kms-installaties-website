@@ -101,22 +101,22 @@ const faqItems = [
   {
     question: 'Is er subsidie voor een laadpaal bij mijn woning?',
     answer:
-      'Voor een laadpaal bij uw eigen woning kunt u geen gebruikmaken van de SPRILA van RVO: die regeling geldt niet voor particuliere bewoners. Woont u in een appartement met een VvE? Dan kan de VvE via de SVVE van RVO subsidie krijgen voor advies en de basisvoorziening op het parkeerterrein, niet voor de laadpalen zelf. Sommige gemeenten geven wel subsidie voor een laadpaal thuis, soms alleen als de paal ook voor anderen toegankelijk is. Kijk daarvoor op de website van uw gemeente. Stand: december 2026.',
+      'Voor een laadpaal bij uw eigen woning kunt u geen gebruikmaken van de SPRILA van RVO: die regeling geldt niet voor particuliere bewoners. Woont u in een appartement met een VvE? Dan kan de VvE via de SVVE van RVO subsidie krijgen voor advies en de basisvoorziening bij de eigen parkeerplaatsen, niet voor de laadpalen zelf. Sommige gemeenten geven wel subsidie voor een laadpaal thuis, soms alleen als de paal ook voor anderen toegankelijk is. Kijk daarvoor op de website van uw gemeente. Stand: december 2026.',
   },
   {
     question: 'Wat betekent het einde van de salderingsregeling voor mijn laadpaal?',
     answer:
-      'Sinds 1 januari 2027 bestaat de salderingsregeling niet meer. Stroom van uw zonnepanelen die u teruglevert, kunt u niet meer wegstrepen tegen de stroom die u afneemt. U krijgt daarvoor een terugleververgoeding van uw energieleverancier. Laadt u uw auto op het moment dat uw panelen stroom opwekken, dan gebruikt u die stroom zelf. Met een slimme laadpaal kunt u het laden daarop afstemmen. Stand: december 2026.',
+      'De salderingsregeling stopt op 1 januari 2027. Vanaf dan kunt u stroom van uw zonnepanelen die u teruglevert niet meer wegstrepen tegen de stroom die u afneemt. U krijgt voor teruggeleverde stroom een terugleververgoeding van uw energieleverancier, maar veel leveranciers rekenen ook terugleverkosten. Die worden met elkaar verrekend, dus terugleveren kan weinig opleveren of zelfs geld kosten. Dat verschilt per contract. Laadt u uw auto op het moment dat uw panelen stroom opwekken, dan gebruikt u die stroom zelf en betaalt u daarover geen terugleverkosten. Met een slimme laadpaal kunt u het laden daarop afstemmen. Stand: december 2026.',
   },
   {
     question: 'Kan ik geld krijgen voor het laden van mijn auto thuis?',
     answer:
-      'Ja, sinds 1 januari 2026 kan dat met emissiereductie-eenheden (ERE\'s). Dit is geen subsidie. U meldt zich aan bij een inboekdienstverlener, die de ERE\'s voor u verkoopt. Uw laadpaal heeft daarvoor een ingebouwde kWh-meter nodig, een zogenoemde MID-meter. Stand: december 2026.',
+      'Ja, onder voorwaarden. Sinds 1 januari 2026 kunt u geld verdienen met het laden van uw auto aan uw eigen laadpaal, via emissiereductie-eenheden (ERE\'s). Dit is geen subsidie. Uw laadpaal heeft daarvoor een ingebouwde kWh-meter nodig, een zogenoemde MID-meter. U meldt zich aan bij een inboekdienstverlener, die de ERE\'s voor u verkoopt en daar kosten voor rekent. Stand: december 2026.',
   },
   {
     question: 'Is er subsidie voor laadpalen bij mijn bedrijf?',
     answer:
-      'Ondernemers die bij de KVK staan ingeschreven, kunnen bij RVO subsidie aanvragen voor laadpunten op hun eigen of gehuurde terrein: de SPRILA. Kijk op rvo.nl voor de actuele aanvraagperiode, het budget en de voorwaarden. Wij adviseren u over de installatie. Stand: december 2026.',
+      'Ondernemers die bij de KVK staan ingeschreven, kunnen bij RVO subsidie aanvragen voor laadpunten op hun eigen of gehuurde terrein: de SPRILA. Voor 2027 kunt u aanvragen van 26 januari tot en met 16 december 2027. Vraagt u minder dan € 25.000 aan? Dien de aanvraag dan in binnen 13 weken na de datum waarop de installatie is uitgevoerd. Vraagt u € 25.000 of meer aan? Dan vraagt u de subsidie aan voordat u de opdracht geeft. Kijk op rvo.nl voor het budget en de voorwaarden. Wij adviseren u over de installatie. Stand: december 2026.',
   },
 ]
 
