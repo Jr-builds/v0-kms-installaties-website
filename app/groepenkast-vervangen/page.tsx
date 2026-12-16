@@ -138,8 +138,10 @@ export default function GroepenkastVervangenPage() {
               ))}
             </ul>
             <p className="leading-relaxed text-gray-600">
-              Ruikt u een brandlucht of ziet u schroeiplekken, wacht dan niet af. Schakel de
-              hoofdschakelaar uit als dat veilig kan en neem contact met ons op. Op de pagina{' '}
+              Ziet u rook, vonken of vuur, ga dan naar buiten en bel 112. Ruikt u een brandlucht in de
+              meterkast of is de meter warm, schakel dan de hoofdschakelaar uit als dat veilig kan en bel
+              direct het Nationaal Storingsnummer 0800-9009 (gratis, dag en nacht). Bel ons daarna voor
+              het herstel van de groepenkast. Op de pagina{' '}
               <Link href="/storing-elektricien" className={textLinkClass}>
                 storing elektricien
               </Link>{' '}

@@ -9,7 +9,7 @@ import Reviews from '@/components/reviews'
 import FAQ from '@/components/faq'
 import ClosingCTA from '@/components/closing-cta'
 import { ServiceJsonLd } from '@/components/service-json-ld'
-import { openingHoursDisplay, phoneDisplay, phoneTelHref } from '@/lib/business'
+import { businessInfo, openingHoursDisplay, phoneDisplay, phoneTelHref } from '@/lib/business'
 import { pageMetadata } from '@/lib/metadata'
 import { buildOfferteHref } from '@/lib/offerte'
 import { pageReviews } from '@/lib/reviews'
@@ -23,7 +23,7 @@ const offerteHref = buildOfferteHref('elektra')
 const stroomuitvalSituaties = [
   {
     title: 'De hele straat of buurt heeft geen stroom',
-    text: 'De storing zit dan in het elektriciteitsnet. Die lost de netbeheerder op. Een elektricien kan daar niets aan veranderen.',
+    text: 'De storing zit dan in het elektriciteitsnet. Die lost de netbeheerder op. Meld de storing bij het Nationaal Storingsnummer 0800-9009 (gratis, dag en nacht).',
   },
   {
     title: 'Alleen uw woning heeft geen stroom',
@@ -55,7 +55,7 @@ const faqItems = [
   {
     question: 'Wat moet ik doen als de stroom in het hele huis is uitgevallen?',
     answer:
-      'Kijk eerst of de buren ook geen stroom hebben. Is dat zo, dan is het een storing in het net en lost de netbeheerder die op. Heeft alleen u geen stroom, controleer dan in de meterkast of de hoofdschakelaar of de aardlekschakelaar is uitgevallen.',
+      'Kijk eerst of de buren ook geen stroom hebben. Is dat zo, dan is het een storing in het net en lost de netbeheerder die op. U kunt die melden via 0800-9009. Heeft alleen u geen stroom, controleer dan in de meterkast of de hoofdschakelaar of de aardlekschakelaar is uitgevallen.',
   },
   {
     question: 'Waarom valt mijn aardlekschakelaar steeds uit?',
@@ -74,7 +74,7 @@ const faqItems = [
   },
   {
     question: 'Wanneer kan ik KMS Installaties bellen bij een storing?',
-    answer: `U kunt ons bellen op ${phoneDisplay}. Bereikbaar: ${openingHoursDisplay}. Bij brand of direct gevaar belt u eerst 112.`,
+    answer: `U kunt ons bellen op ${phoneDisplay}. Wij zijn bereikbaar van maandag tot en met zondag, ${businessInfo.openingHours.opens}-${businessInfo.openingHours.closes}. Bij storingen kunt u ons ook buiten die tijden bellen. Bij brand of direct gevaar belt u eerst 112.`,
   },
   {
     question: 'In welke regio komen jullie langs bij een storing?',
@@ -97,7 +97,7 @@ export default function StoringElektricienPage() {
       <main id="main-content">
         <ServiceHero
           title="Storing elektricien bij stroomuitval, aardlek of kortsluiting"
-          subtitle={`Valt de stroom uit of blijft de aardlekschakelaar uitvallen? Lees wat u zelf veilig kunt controleren en wanneer u ons belt. Bereikbaar: ${openingHoursDisplay}.`}
+          subtitle="Valt de stroom uit of blijft de aardlekschakelaar uitvallen? Lees wat u zelf veilig kunt controleren en wanneer u ons belt. Bij storingen kunt u ons altijd bellen."
           imageKey="elektra.storingen"
           textNamespace="storingElektricien.hero"
           offerteDienst="elektra"
@@ -132,8 +132,9 @@ export default function StoringElektricienPage() {
             </ul>
             <p className="leading-relaxed text-gray-600">
               Staat alles in de meterkast aan en heeft u toch geen stroom, terwijl de buren wel stroom
-              hebben? Dan kan de hoofdzekering van de aansluiting defect zijn. Die is verzegeld en wordt
-              door de netbeheerder vervangen.
+              hebben? Kijk dan of er bij de meter een schakelaar (hoofdautomaat) uit staat. Zet eerst zware
+              apparaten uit en schakel hem daarna weer in. Zit er een gesloten, verzegelde kast, dan kan
+              de hoofdzekering defect zijn. Die vervangt de netbeheerder. Bel daarvoor 0800-9009.
             </p>
           </div>
         </section>
@@ -204,7 +205,10 @@ export default function StoringElektricienPage() {
             </ul>
             <p className="mb-4 leading-relaxed text-gray-600">
               Schakel bij twijfel de betreffende groep of de hoofdschakelaar uit en raak niets aan dat nat
-              of beschadigd is. Bij brand of direct gevaar belt u 112.
+              of beschadigd is. Ziet u rook, vonken of vuur, ga dan naar buiten en bel 112. Ruikt u een
+              brandlucht in de meterkast of is de meter warm, bel dan direct het Nationaal
+              Storingsnummer 0800-9009 (gratis, dag en nacht). Bel ons daarna voor het herstel van uw
+              installatie.
             </p>
             <h3 className="mb-2 mt-8 text-lg font-bold text-kms-navy">Zo helpen wij bij een storing</h3>
             <p className="mb-4 leading-relaxed text-gray-600">
@@ -212,8 +216,8 @@ export default function StoringElektricienPage() {
               <a href={phoneTelHref} className={textLinkClass}>
                 {phoneDisplay}
               </a>
-              . Bereikbaar: {openingHoursDisplay}. Vertel wat er uitvalt en wat u al heeft geprobeerd. Een
-              foto van de groepenkast helpt ons om de situatie in te schatten.
+              . Bereikbaar: {openingHoursDisplay}, bij storingen ook buiten die tijden. Vertel wat er
+              uitvalt en wat u al heeft geprobeerd. Een foto van de groepenkast helpt ons om de situatie in te schatten.
             </p>
             <p className="leading-relaxed text-gray-600">
               Ter plaatse meten wij de installatie door, sporen wij de oorzaak op en bespreken wij met u
@@ -232,7 +236,7 @@ export default function StoringElektricienPage() {
         <FAQ items={faqItems} namespace="storingElektricien.faq" />
         <ClosingCTA
           title="Storing aan uw elektra?"
-          subtitle={`Bel ons of stuur een aanvraag met een korte omschrijving van de storing. Bereikbaar: ${openingHoursDisplay}.`}
+          subtitle="Bel ons of stuur een aanvraag met een korte omschrijving van de storing. Bij storingen kunt u ons ook buiten onze openingstijden bellen."
           primaryHref={offerteHref}
         />
       </main>
