@@ -246,7 +246,7 @@ export const pageMetadata = {
     imageKey: 'elektra.groepenkast',
   }),
   storingElektricien: createPageMetadata({
-    title: 'Storing elektricien: stroomuitval, aardlek of kortsluiting | KMS Installaties',
+    title: 'Storing elektricien: stroom of aardlek | KMS Installaties',
     description:
       'Stroomuitval, een aardlekschakelaar die uitvalt of kortsluiting? Lees wat u zelf kunt controleren en wanneer u een elektricien van KMS Installaties belt.',
     path: '/storing-elektricien',
