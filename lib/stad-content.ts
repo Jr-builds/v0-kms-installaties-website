@@ -218,19 +218,19 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
 
   ridderkerk: {
     elektra: {
-      heading: 'Meterkast, bedrading en storingen in Ridderkerk',
+      heading: 'Laadpaal, meterkast en storingen in Ridderkerk',
       paragraphs: [
-        'In Ridderkerk hebben wij een verouderde groepenkast vervangen door een moderne installatie met voldoende groepen en aardlekbeveiliging. Daarbij is de bestaande bedrading gecontroleerd en is het werk opgeleverd met een groepenverklaring. Het resultaat is een veilige en overzichtelijke meterkast waar later eenvoudig een groep bij kan.',
-        'Heeft u in Ridderkerk ook een oude kast met te weinig groepen? Zeker als u van plan bent elektrisch te gaan koken of een laadpaal te laten plaatsen, is het verstandig eerst naar de meterkast te laten kijken. Wij beoordelen of de bestaande kast volstaat of dat vervangen de betere keuze is.',
+        'In Ridderkerk hebben wij voor een particuliere klant een laadpaal aan huis geïnstalleerd, inclusief aansluiting op de meterkast en volledige configuratie. De laadpaal is eenvoudig te bedienen en overzichtelijk ingesteld, zodat ook senioren er veilig en zonder ingewikkelde handelingen gebruik van kunnen maken.',
+        'Wilt u in Ridderkerk ook een laadpaal laten plaatsen of elektrisch gaan koken? Dan is het verstandig eerst naar de meterkast te laten kijken. Wij beoordelen of de bestaande groepenkast volstaat, of dat uitbreiden of vervangen de betere keuze is.',
         'KMS Installaties is gevestigd in Zwijndrecht en komt vanuit daar naar Ridderkerk. Naast groepenkasten verzorgen wij complete huisinstallaties, aanpassingen bij een verbouwing, verlichting en het verhelpen van storingen. Een eerste bezoek voor advies is vrijblijvend.',
       ],
-      projectsHeading: 'Elektraproject in Ridderkerk',
+      projectsHeading: 'Laadpaalproject in Ridderkerk',
       faqTitle: 'Veelgestelde vragen over elektra in Ridderkerk',
       faq: [
         {
-          question: 'Heeft KMS al groepenkasten vervangen in Ridderkerk?',
+          question: 'Heeft KMS al een laadpaal geplaatst in Ridderkerk?',
           answer:
-            'Ja. In Ridderkerk hebben wij een verouderde groepenkast vervangen door een moderne kast met aardlekbeveiliging, inclusief controle van de bestaande bedrading en oplevering met groepenverklaring.',
+            'Ja. In Ridderkerk hebben wij voor een particuliere klant een laadpaal aan huis geïnstalleerd, inclusief aansluiting op de meterkast en volledige configuratie. De laadpaal is zo ingesteld dat ook senioren er eenvoudig mee kunnen laden.',
         },
         {
           question: 'Waar komt de elektricien van KMS vandaan?',
@@ -250,11 +250,10 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
     airconditioning: {
       heading: 'Airco en binnenklimaat in Ridderkerk',
       paragraphs: [
-        'KMS Installaties houdt zich in Ridderkerk bezig met het binnenklimaat in brede zin. Zo hebben wij in Ridderkerk een verouderde WTW-unit vervangen en de ventilatiekanalen waar nodig vernieuwd. Voor koeling en verwarming leveren en installeren wij airconditioning, bij particulieren en bij bedrijven.',
+        'KMS Installaties houdt zich in Ridderkerk bezig met het binnenklimaat in brede zin. Voor koeling en verwarming leveren en installeren wij airconditioning, bij particulieren en bij bedrijven. Daarnaast verzorgen wij ventilatie, van WTW-systemen en mechanische ventilatie tot onderhoud.',
         'Bij een aanvraag uit Ridderkerk komen wij vanuit Zwijndrecht bij u langs. Wij kijken naar de grootte van de ruimte, de ligging ten opzichte van de zon en de route voor de koelleidingen. Op basis daarvan krijgt u een voorstel voor een wandunit of, bij meerdere kamers, een multisplit-systeem.',
         'Een airco die goed onderhouden wordt, blijft zuinig en stil werken. Daarom kunt u ons ook inschakelen voor periodiek onderhoud: wij reinigen de binnen- en buitenunit, vervangen filters en controleren of het systeem naar behoren werkt.',
       ],
-      projectsHeading: 'Aircoprojecten in Ridderkerk',
       faqTitle: 'Veelgestelde vragen over airco in Ridderkerk',
       faq: [
         {
@@ -265,7 +264,7 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
         {
           question: 'Doet KMS in Ridderkerk ook ventilatie?',
           answer:
-            'Ja. In Ridderkerk hebben wij een oude WTW-unit vervangen door een modern systeem en de ventilatiekanalen geïnspecteerd en waar nodig vernieuwd.',
+            'Ja. Wij leveren en installeren WTW-systemen en mechanische ventilatie en doen onderhoud aan ventilatie- en WTW-systemen, voor particulieren en bedrijven.',
         },
         {
           question: 'Kan ik mijn airco in Ridderkerk door KMS laten onderhouden?',
