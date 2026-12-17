@@ -160,10 +160,9 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
       heading: 'Elektricien voor woningen en bedrijven in Dordrecht',
       paragraphs: [
         'Dordrecht ligt aan de overkant van de Oude Maas, tegenover onze vestigingsplaats Zwijndrecht. Vanuit Zwijndrecht komen onze monteurs naar Dordrecht voor zowel kleine klussen als grotere installaties, bij particulieren en bij bedrijven.',
-        'Een voorbeeld van zakelijk werk in Dordrecht: op het parkeerterrein van een bedrijfspand hebben wij drie laadpalen geïnstalleerd. De palen zijn gekoppeld via dynamic loadbalancing, zodat het totale vermogen binnen de capaciteit van de aansluiting blijft. De bekabeling, de uitbreiding van de groepenkast en een gebruikersinstructie voor de medewerkers hoorden bij de opdracht.',
+        'Bedrijven in Dordrecht kunnen bij ons terecht voor nieuwe verlichting, extra aansluitpunten of laadpunten voor medewerkers en bezoekers. Bij laadpunten bespreken wij vooraf het beschikbare vermogen, load balancing en de gewenste uitbreidingsmogelijkheden.',
         'Voor woningen in Dordrecht doen wij onder meer het vervangen van groepenkasten, het vernieuwen van oude bedrading bij een renovatie, het aanleggen van verlichting en het opsporen van kortsluiting. Wij komen vooraf vrijblijvend langs, zodat u weet waar u aan toe bent voordat het werk begint.',
       ],
-      projectsHeading: 'Laadpaalproject in Dordrecht',
       faqTitle: 'Veelgestelde vragen over elektra in Dordrecht',
       faq: [
         {
@@ -171,9 +170,9 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
           answer: `Nee, wij zijn gevestigd in Zwijndrecht, aan de ${adres}. Vanuit Zwijndrecht werken wij ook in Dordrecht.`,
         },
         {
-          question: 'Heeft KMS ervaring met laadpalen voor bedrijven in Dordrecht?',
+          question: 'Plaatst KMS ook laadpalen bij bedrijven in Dordrecht?',
           answer:
-            'Ja. Bij een bedrijfspand in Dordrecht hebben wij drie laadpalen geplaatst met dynamic loadbalancing, inclusief bekabeling en uitbreiding van de groepenkast.',
+            "Ja. Wij verzorgen laadoplossingen voor bedrijven, VvE's en wagenparken, met meerdere laadpunten en load balancing. Vooraf bespreken wij het beschikbare vermogen en de gewenste uitbreidingsmogelijkheden.",
         },
         {
           question: 'Kan ik in Dordrecht ook buiten kantooruren een storing melden?',
@@ -193,7 +192,6 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
         'Voor bedrijven bekijken wij hoe de ruimte gebruikt wordt: hoeveel werkplekken er zijn, welke zones apart geregeld moeten worden en waar de buitenunits kunnen staan. Afhankelijk daarvan adviseren wij wandunits, plafondunits of een multisplit-systeem. Thuis gaat het vaak om één of twee kamers en volstaat een eenvoudiger opstelling.',
         'Heeft u in Dordrecht al een airco hangen? Dan kunt u ons ook bellen voor periodiek onderhoud, het reinigen van de binnen- en buitenunit of een storing. Wij stellen eerst vast wat er aan de hand is en vervangen onderdelen alleen als dat nodig is.',
       ],
-      projectsHeading: 'Aircoprojecten in Dordrecht',
       faqTitle: 'Veelgestelde vragen over airco in Dordrecht',
       faq: [
         {
