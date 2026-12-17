@@ -10,10 +10,6 @@ const OUDE_DIENST_PADEN: Record<string, string> = {
   'cameras-systemen': '/cameras-systemen',
   'groepenkast-vervangen': '/groepenkast-vervangen',
   'storing-elektricien': '/storing-elektricien',
-  airco: '/airconditioning',
-  cameras: '/cameras-systemen',
-  vastgoedbeheer: '/technisch-vastgoedbeheer',
-  laadpalen: '/laadpaal',
 }
 
 interface OudeDienstPageProps {
