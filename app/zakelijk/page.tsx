@@ -99,8 +99,8 @@ const projecten: {
   imageLabel: string
 }[] = [
   {
-    title: 'Laadpunten bij een bedrijfspand in Dordrecht',
-    text: 'Drie laadpalen geplaatst met dynamische load balancing. Medewerkers kunnen hun auto tijdens werktijd opladen.',
+    title: 'Laadoplossing bij een tandartspraktijk in Roosendaal',
+    text: 'Een Zaptec Go 2-laadstation geleverd en geïnstalleerd, zodat elektrische voertuigen op eigen terrein efficiënt en veilig kunnen worden opgeladen.',
     imageKey: 'laadpaal.onderhoud',
     imageLabel: 'Laadpaal bij een pand',
   },
