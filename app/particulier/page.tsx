@@ -80,17 +80,17 @@ const projecten: {
   imageKey: SiteImageKey
 }[] = [
   {
-    title: 'Groepenkast in Ridderkerk',
-    text: 'De oude groepenkast is vervangen en voorzien van aardlekbeveiliging en een groepenverklaring.',
-    imageKey: 'project.elektra-ridderkerk-groepenkast',
+    title: 'Laadpaal aan huis in Ridderkerk',
+    text: 'Een laadpaal geïnstalleerd en aangesloten op de meterkast, zo ingesteld dat ook senioren er eenvoudig mee kunnen laden.',
+    imageKey: 'project.laadpaal-barendrecht-zakelijk',
   },
   {
-    title: 'Elektra in een nieuwbouwwoning in Rotterdam',
-    text: 'De elektrische installatie aangelegd, inclusief aansluiting voor een laadpaal.',
+    title: 'Elektra vernieuwd in een woning in Rotterdam',
+    text: 'De volledige elektrische installatie vernieuwd, met nieuwe bekabeling met aarding, stopcontacten, schakelmateriaal en wandverlichting.',
     imageKey: 'project.elektra-rotterdam-nieuwbouw',
   },
   {
-    title: 'Ventilatie in Ridderkerk',
+    title: 'Ventilatie in Zwijndrecht',
     text: 'De bestaande WTW-unit vervangen en het leidingwerk vernieuwd.',
     imageKey: 'project.ventilatie-ridderkerk-wtw',
   },
