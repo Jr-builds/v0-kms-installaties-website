@@ -131,6 +131,17 @@ export default async function ElektricienStadPage({ params }: ElektricienStadPag
               {stad.name}. Van meterkastvervanging tot complete renovaties: onze gecertificeerde elektriciens
               denken mee en leveren werk dat voldoet aan de NEN-normen.
             </p>
+            <p className="mt-4 text-gray-600 leading-relaxed">
+              Lees ook meer over{' '}
+              <Link href="/groepenkast-vervangen" className="font-semibold text-kms-yellow-dark hover:underline">
+                groepenkast vervangen
+              </Link>{' '}
+              en over{' '}
+              <Link href="/storing-elektricien" className="font-semibold text-kms-yellow-dark hover:underline">
+                wat u doet bij een storing
+              </Link>
+              .
+            </p>
           </div>
         </section>
 
