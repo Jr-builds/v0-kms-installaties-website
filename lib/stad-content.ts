@@ -6,7 +6,8 @@ import type { StadDienst } from '@/lib/steden'
 export interface StadDienstContent {
   heading: string
   paragraphs: string[]
-  projectsHeading: string
+  /** Kop boven de projecten uit deze plaats. Alleen invullen als er projecten in deze plaats staan. */
+  projectsHeading?: string
   faqTitle: string
   faq: FaqItem[]
 }
@@ -31,7 +32,7 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
         `KMS Installaties is gevestigd in Zwijndrecht, aan de ${adres}. Voor elektrawerk in Zwijndrecht hoeft u dus geen bedrijf van ver te laten komen: onze monteurs werken vanuit dezelfde plaats als waar u woont of onderneemt. Dat maakt het eenvoudig om langs te komen, de situatie te bekijken en samen af te spreken wat er moet gebeuren.`,
         `In Zwijndrecht hebben wij onder meer een groepenkast volledig vervangen nadat de meterkast waterschade had opgelopen. De beschadigde kast is veilig buiten bedrijf gesteld, de nieuwe kast is aangesloten en uitgebreid getest. Daarnaast kunt u bij ons terecht voor extra groepen en stopcontacten, verlichting binnen en buiten, het aansluiten van een laadpaal en het opsporen van storingen. Wij werken voor particulieren en voor bedrijven en zijn bereikbaar ${bereikbaar}.`,
       ],
-      projectsHeading: 'Elektraprojecten in Zwijndrecht',
+      projectsHeading: 'Elektraproject in Zwijndrecht',
       faqTitle: 'Veelgestelde vragen over elektra in Zwijndrecht',
       faq: [
         {
@@ -63,17 +64,11 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
       heading: 'Airco laten plaatsen door een bedrijf uit Zwijndrecht',
       paragraphs: [
         `Zoekt u in Zwijndrecht een airco voor uw woning, kantoor of bedrijfsruimte? KMS Installaties zit zelf in Zwijndrecht, aan de ${adres}. Wij komen bij u langs, bekijken de ruimtes en adviseren welk systeem past: een enkele wandunit of een multisplit-systeem waarbij meerdere binnenunits op één buitenunit werken.`,
-        `Een voorbeeld uit Zwijndrecht: voor een open kantoorruimte van circa 200 m² hebben wij een multisplit-systeem ontworpen en geïnstalleerd. De ruimte is in zones verdeeld, zodat er efficiënt gekoeld en verwarmd wordt, en bij de keuze van de units is gelet op het geluidsniveau tijdens kantooruren.`,
         `Wij leveren airconditioning van A-merken zoals Mitsubishi, Daikin en LG en verzorgen de plaatsing van begin tot eind. Na de installatie kunt u ook voor onderhoud, reiniging en storingen bij ons terecht. Wij zijn bereikbaar ${bereikbaar}.`,
+        'Ook voor ventilatie kunt u bij ons terecht. In Zwijndrecht hebben wij bij een woning de bestaande WTW-installatie vervangen door een nieuwe, energiezuinige WTW-unit. Daarbij is het leidingwerk vernieuwd en is de complete installatie ingeregeld en getest.',
       ],
-      projectsHeading: 'Aircoproject in Zwijndrecht',
       faqTitle: 'Veelgestelde vragen over airco in Zwijndrecht',
       faq: [
-        {
-          question: 'Heeft KMS al airco geïnstalleerd in Zwijndrecht?',
-          answer:
-            'Ja. In Zwijndrecht hebben wij onder meer een multisplit-systeem geïnstalleerd in een open kantoorruimte van circa 200 m², met aparte zones voor koelen en verwarmen.',
-        },
         {
           question: 'Waar zit KMS Installaties in Zwijndrecht?',
           answer: `Wij zijn gevestigd aan de ${adres}. Voor advies komen wij naar u toe, zodat wij de ruimte en de plek voor de binnen- en buitenunit ter plaatse kunnen beoordelen.`,
@@ -86,6 +81,11 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
         {
           question: 'Kan ik bij KMS ook terecht voor onderhoud of een storing aan mijn airco in Zwijndrecht?',
           answer: `Ja. Naast levering en installatie doen wij periodiek onderhoud, reiniging en reparaties. Wij zijn bereikbaar ${bereikbaar}.`,
+        },
+        {
+          question: 'Doet KMS in Zwijndrecht ook ventilatie?',
+          answer:
+            'Ja. In Zwijndrecht hebben wij bij een woning de bestaande WTW-installatie vervangen door een nieuwe, energiezuinige WTW-unit en het leidingwerk vernieuwd.',
         },
       ],
     },

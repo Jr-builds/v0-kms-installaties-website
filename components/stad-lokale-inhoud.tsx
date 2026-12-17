@@ -9,6 +9,10 @@ interface StadLokaleInhoudProps {
 
 /** Lokale introductie en projecten uit de plaats zelf, alleen voor kernplaatsen. */
 export default function StadLokaleInhoud({ content, projects }: StadLokaleInhoudProps) {
+  const projectsHeading =
+    content.projectsHeading ??
+    (projects.length === 1 ? 'Project in deze plaats' : 'Projecten in deze plaats')
+
   return (
     <section className="bg-kms-light py-16 sm:py-20">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -26,7 +30,7 @@ export default function StadLokaleInhoud({ content, projects }: StadLokaleInhoud
         {projects.length > 0 && (
           <div className="mt-12">
             <h3 className="text-xl font-bold text-kms-navy mb-6 max-w-3xl mx-auto">
-              {content.projectsHeading}
+              {projectsHeading}
             </h3>
             <ul
               className={
