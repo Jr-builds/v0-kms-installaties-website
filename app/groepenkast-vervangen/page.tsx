@@ -17,7 +17,7 @@ import { pageReviews } from '@/lib/reviews'
 export const metadata: Metadata = pageMetadata.groepenkastVervangen
 
 const PAGE_PATH = '/groepenkast-vervangen'
-const offerteHref = buildOfferteHref('elektra')
+const offerteHref = buildOfferteHref()
 
 const signalen = [
   'Uw kast heeft nog schroefzekeringen (stoppen) in plaats van installatieautomaten.',
@@ -105,7 +105,6 @@ export default function GroepenkastVervangenPage() {
           subtitle="Een veilige meterkast met genoeg groepen voor koken, laden en zonnepanelen. KMS Installaties uit Zwijndrecht adviseert, monteert en test de nieuwe kast."
           imageKey="elektra.groepenkast"
           textNamespace="groepenkastVervangen.hero"
-          offerteDienst="elektra"
         />
         <TrustBar variant="slim" />
 

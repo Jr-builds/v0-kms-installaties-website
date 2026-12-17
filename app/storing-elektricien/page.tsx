@@ -18,7 +18,7 @@ import { serviceAreaFromZwijndrecht } from '@/lib/service-area'
 export const metadata: Metadata = pageMetadata.storingElektricien
 
 const PAGE_PATH = '/storing-elektricien'
-const offerteHref = buildOfferteHref('elektra')
+const offerteHref = buildOfferteHref()
 
 const stroomuitvalSituaties = [
   {
@@ -100,7 +100,6 @@ export default function StoringElektricienPage() {
           subtitle="Valt de stroom uit of blijft de aardlekschakelaar uitvallen? Lees wat u zelf veilig kunt controleren en wanneer u ons belt. Bij storingen kunt u ons altijd bellen."
           imageKey="elektra.storingen"
           textNamespace="storingElektricien.hero"
-          offerteDienst="elektra"
         />
         <TrustBar variant="slim" />
 

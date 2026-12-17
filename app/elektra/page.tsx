@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import { ArrowRight } from 'lucide-react'
 import Navbar from '@/components/navbar'
 import { pageMetadata } from '@/lib/metadata'
 
@@ -25,6 +27,11 @@ const dienstenCards = [
   { imageKey: 'elektra.keukenBadkamer' as const, imageLabel: 'Foto: elektra keuken badkamer', title: 'Elektra in Keuken & Badkamer', description: 'Veilige aansluitingen voor keukens en badkamers, inclusief kookgroepen, verlichting, stopcontacten en afzuiging.' },
   { imageKey: 'elektra.cameras' as const, imageLabel: 'Foto: camera bewaking systeem', title: 'Camerasystemen', description: "Professionele beveiligingscamera's voor woningen en bedrijven. Altijd zicht op uw eigendommen, waar u ook bent." },
   { imageKey: 'elektra.storingen' as const, imageLabel: 'Foto: storingsmelding elektricien', title: 'Storingen & Onderhoud', description: 'Snel ter plaatse bij storingen, kortsluiting en stroomuitval. Ook voor periodiek onderhoud en veiligheidscontroles.' },
+]
+
+const dienstLinks = [
+  { href: '/groepenkast-vervangen', label: 'Meer over groepenkast vervangen' },
+  { href: '/storing-elektricien', label: 'Meer over storingen en stroomuitval' },
 ]
 
 const waaromItems = [
@@ -72,6 +79,25 @@ export default function ElektraPage() {
         </section>
 
         <DienstenGrid title="Onze elektradiensten" titleKey="elektra.diensten.title" cards={dienstenCards} />
+        <section className="-mt-8 bg-kms-light pb-16 sm:-mt-10 sm:pb-20">
+          <ul className="mx-auto flex max-w-7xl flex-col items-center gap-3 px-4 text-center sm:flex-row sm:justify-center sm:gap-10 sm:px-6 lg:px-8">
+            {dienstLinks.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="group inline-flex items-center gap-1.5 font-semibold text-kms-yellow-dark hover:underline"
+                >
+                  {item.label}
+                  <ArrowRight
+                    className="size-4 shrink-0 transition-transform group-hover:translate-x-0.5"
+                    strokeWidth={2.5}
+                    aria-hidden
+                  />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
         <WaaromKMS items={waaromItems} />
         <MerkLogos brands={['ABB', 'Hager', 'Alfen', 'Gira', 'Jung', 'Zaptec']} />
         <Reviews reviews={reviews} title="Klanten over ons elektrawerk" />
