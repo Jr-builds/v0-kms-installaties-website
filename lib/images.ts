@@ -124,23 +124,23 @@ export const siteImages = {
   // Unieke foto per projectkaart (projectenpagina)
   'project.elektra-zwijndrecht-meterkast': {
     src: '/elektra-groepenkast.jpg',
-    alt: 'Noodstroomvoorziening met omschakelaar voor zakelijke klant',
-    label: 'Project: noodstroomvoorziening Papendrecht',
+    alt: 'Zakelijke laadoplossing bij een tandartspraktijk in Roosendaal',
+    label: 'Project: laadoplossing tandartspraktijk Roosendaal',
   },
   'project.elektra-rotterdam-nieuwbouw': {
     src: '/electrician-professional-work.jpg',
-    alt: 'Elektra nieuwbouwwoning in Rotterdam',
-    label: 'Project: elektra nieuwbouw Rotterdam',
+    alt: 'Renovatie van de elektrische installatie in een woning in Rotterdam',
+    label: 'Project: renovatie elektra woning Rotterdam',
   },
   'project.elektra-ridderkerk-groepenkast': {
     src: '/elektra-groepenkast.jpg',
-    alt: 'Groepenkast moderniseren in Ridderkerk',
-    label: 'Project: groepenkast Ridderkerk',
+    alt: 'Elektrische installatie voor een woningsplitsing in Rotterdam',
+    label: 'Project: woningsplitsing Rotterdam',
   },
   'project.elektra-dordrecht-verlichting': {
     src: '/electrician-professional-work.jpg',
-    alt: 'Vervanging van een groepenkast na waterschade',
-    label: 'Project: groepenkast na waterschade',
+    alt: 'Vervanging van een groepenkast na waterschade in Zwijndrecht',
+    label: 'Project: groepenkast na waterschade Zwijndrecht',
   },
   'page.zakelijk.papendrecht': {
     src: null,
@@ -149,18 +149,18 @@ export const siteImages = {
   },
   'project.laadpaal-dordrecht-bedrijf': {
     src: '/hero-laadpaal.png',
-    alt: 'Laadpalen bij bedrijfspand in Dordrecht',
-    label: 'Project: laadpaal bedrijf Dordrecht',
+    alt: 'Zaptec Go 2 laadpaal op een laadzuil in Kappelle',
+    label: 'Project: Zaptec Go 2 op laadzuil Kappelle',
   },
   'project.laadpaal-zwijndrecht-thuis': {
     src: '/hero-laadpaal.png',
-    alt: 'Zakelijke Alfen-laadpaal met Siemens load balancing',
-    label: 'Project: zakelijke Alfen-laadpaal',
+    alt: 'Zakelijke Alfen-laadpaal met Siemens load balancing in Papendrecht',
+    label: 'Project: zakelijke Alfen-laadpaal Papendrecht',
   },
   'project.laadpaal-barendrecht-zakelijk': {
     src: '/hero-laadpaal.png',
-    alt: 'Zakelijke laadpunten in Barendrecht',
-    label: 'Project: laadpaal zakelijk Barendrecht',
+    alt: 'Laadpaal aan huis in Ridderkerk',
+    label: 'Project: laadpaal aan huis Ridderkerk',
   },
   'project.airco-rotterdam-schilderij': {
     src: '/airco-buitenunit.jpg',
@@ -169,18 +169,18 @@ export const siteImages = {
   },
   'project.airco-rotterdam-mitsubishi': {
     src: '/airco-buitenunit.jpg',
-    alt: 'Mitsubishi Heavy airco-units in Rotterdam',
+    alt: 'Mitsubishi Heavy airconditioners in een woning in Rotterdam',
     label: 'Project: airco Mitsubishi Rotterdam',
   },
   'project.airco-zwijndrecht-kantoor': {
     src: '/airco-binnenunit.jpg',
-    alt: 'Klimaatbeheersing kantoor in Zwijndrecht',
-    label: 'Project: airco kantoor Zwijndrecht',
+    alt: 'LG ARTCOOL Gallery airconditioner in Breda',
+    label: 'Project: LG ARTCOOL Gallery Breda',
   },
   'project.ventilatie-ridderkerk-wtw': {
     src: '/ventilatie-wtw.jpg',
-    alt: 'WTW-unit vervangen in Ridderkerk',
-    label: 'Project: WTW Ridderkerk',
+    alt: 'WTW-unit vervangen in Zwijndrecht',
+    label: 'Project: WTW Zwijndrecht',
   },
   'project.cameras-almere-woning': {
     src: '/cameras-buiten.jpg',
