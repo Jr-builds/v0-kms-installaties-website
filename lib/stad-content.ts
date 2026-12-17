@@ -99,7 +99,6 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
         'In Hendrik-Ido-Ambacht kunt u ons inschakelen voor uiteenlopend elektrawerk. Bijvoorbeeld het vervangen van een verouderde groepenkast, het aanpassen van de installatie bij een verbouwing, de aansluitpunten voor een nieuwe keuken of badkamer, tuin- en gevelverlichting of een laadpunt voor uw elektrische auto.',
         'Wij komen eerst vrijblijvend bij u kijken. Zo weet u vooraf wat er nodig is en krijgt u een offerte die past bij uw woning of pand. Is het werk klaar, dan leggen wij uit wat er is gedaan en laten wij de werkplek netjes achter.',
       ],
-      projectsHeading: 'Elektraprojecten in Hendrik-Ido-Ambacht',
       faqTitle: 'Veelgestelde vragen over elektra in Hendrik-Ido-Ambacht',
       faq: [
         {
@@ -117,9 +116,9 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
             'Ja, het vervangen van oude groepenkasten hoort bij ons vaste werk. Wij plaatsen een nieuwe kast met automaten en aardlekbeveiliging en controleren daarbij de bestaande bedrading.',
         },
         {
-          question: 'Wat kost het om iemand te laten kijken in Hendrik-Ido-Ambacht?',
+          question: 'Wat kost elektrawerk in Hendrik-Ido-Ambacht?',
           answer:
-            'Een eerste bezoek voor advies is vrijblijvend. Wij bekijken de situatie in uw woning of pand en maken daarna een offerte.',
+            'Dat hangt af van het werk en de situatie in uw woning of pand. Beschrijf uw situatie in het offerteformulier, dan ontvangt u een vrijblijvende prijsindicatie. U krijgt binnen 1 werkdag een reactie, meestal dezelfde dag. In de offerte ziet u welke materialen en werkzaamheden zijn inbegrepen en wat de totaalprijs inclusief btw is. Moeten wij de situatie eerst zien, dan komen wij vrijblijvend langs.',
         },
       ],
     },
@@ -130,7 +129,6 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
         'Tijdens dat bezoek bespreken wij welke ruimtes u wilt koelen of verwarmen, waar de binnenunit het minst opvalt en waar de buitenunit kan staan. Voor één ruimte is een wandunit meestal voldoende. Wilt u meerdere kamers aansluiten, dan is een multisplit-systeem een logische keuze.',
         'Een moderne airco koelt niet alleen. In de koudere maanden gebruikt u hetzelfde toestel om te verwarmen. Wij werken met A-merken zoals Mitsubishi, Daikin en LG en zorgen voor een nette afwerking van leidingen en afvoer.',
       ],
-      projectsHeading: 'Aircoprojecten in Hendrik-Ido-Ambacht',
       faqTitle: 'Veelgestelde vragen over airco in Hendrik-Ido-Ambacht',
       faq: [
         {
