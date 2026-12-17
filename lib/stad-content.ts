@@ -318,7 +318,6 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
         'Kiest u voor meerdere kamers, dan is een multisplit-systeem geschikt: één buitenunit met meerdere binnenunits. Elke kamer krijgt een eigen bediening. Met een wifi-module regelt u de temperatuur bovendien via een app, ook als u niet thuis bent. Wilt u alleen één ruimte aanpakken, dan plaatsen wij een losse wandunit.',
         'Wij leveren toestellen van A-merken zoals Mitsubishi, Daikin en LG. Omdat wij zowel de levering als de installatie doen, heeft u één aanspreekpunt van het eerste advies tot en met de oplevering. Ook daarna kunt u bij ons terecht voor onderhoud en storingen.',
       ],
-      projectsHeading: 'Aircoprojecten in Papendrecht',
       faqTitle: 'Veelgestelde vragen over airco in Papendrecht',
       faq: [
         {
@@ -348,17 +347,15 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
     elektra: {
       heading: 'Elektricien in Barendrecht voor thuis en op kantoor',
       paragraphs: [
-        'Bij een kantoorlocatie in Barendrecht hebben wij twee laadpunten geïnstalleerd voor medewerkers en bezoekers. Vooraf zijn de kabelroutes gepland en bij de oplevering hebben de gebruikers een korte instructie gekregen. De laadvoorziening is sindsdien klaar voor dagelijks zakelijk gebruik.',
-        'Ondernemers in Barendrecht kunnen ons daarnaast inschakelen voor elektra in kantoor of bedrijfsruimte, verlichting en preventief onderhoud. Voor bewoners verzorgen wij onder meer nieuwe groepenkasten, elektra in keuken en badkamer, buitenverlichting en een laadpaal aan huis.',
+        'Ondernemers in Barendrecht kunnen ons inschakelen voor elektra in kantoor of bedrijfsruimte, verlichting, laadpunten voor medewerkers en bezoekers en preventief onderhoud. Voor bewoners verzorgen wij onder meer nieuwe groepenkasten, elektra in keuken en badkamer, buitenverlichting en een laadpaal aan huis.',
         'KMS Installaties is gevestigd in Zwijndrecht en komt vanuit daar naar Barendrecht. Wij maken graag eerst een afspraak om bij u te komen kijken. Dat bezoek is vrijblijvend. U krijgt uitleg over wat er nodig is en een offerte waarin het werk duidelijk is omschreven.',
       ],
-      projectsHeading: 'Laadpaalproject in Barendrecht',
       faqTitle: 'Veelgestelde vragen over elektra in Barendrecht',
       faq: [
         {
-          question: 'Heeft KMS in Barendrecht al laadpunten geplaatst?',
+          question: 'Kan KMS in Barendrecht laadpunten plaatsen?',
           answer:
-            'Ja. Bij een kantoorlocatie in Barendrecht hebben wij twee laadpunten geïnstalleerd voor medewerkers en bezoekers, inclusief planning van de kabelroutes en een korte gebruikersinstructie.',
+            'Ja, bij woningen en bij bedrijven. Bij een laadpaal aan huis controleren wij de meterkast en krijgt u uitleg bij de oplevering. Voor bedrijven bespreken wij vooraf het beschikbare vermogen en of load balancing nodig is.',
         },
         {
           question: 'Zit KMS Installaties in Barendrecht?',
@@ -382,7 +379,6 @@ const kernplaatsen: Record<string, KernplaatsContent> = {
         'Wij komen vanuit Zwijndrecht naar u toe en beginnen met een vrijblijvend bezoek. U krijgt advies over het type unit en de plaatsing. Daarna leveren en installeren wij het systeem zelf. Wij werken met A-merken zoals Mitsubishi, Daikin en LG, zodat u een toestel krijgt dat zuinig koelt en ook kan verwarmen.',
         'Werkt uw huidige airco in Barendrecht niet goed meer, lekt er water of koelt hij minder dan voorheen? Ook dan kunt u ons bellen. Wij zoeken de oorzaak op en herstellen het probleem. Met periodiek onderhoud voorkomt u dat soort storingen zoveel mogelijk.',
       ],
-      projectsHeading: 'Aircoprojecten in Barendrecht',
       faqTitle: 'Veelgestelde vragen over airco in Barendrecht',
       faq: [
         {
