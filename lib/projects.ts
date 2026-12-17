@@ -28,32 +28,38 @@ export const allProjects: Project[] = [
   {
     id: 'elektra-zwijndrecht-meterkast',
     category: 'Elektra',
-    city: 'Zwijndrecht',
-    title: 'Volledige herinstallatie meterkast',
-    description: 'Groepenkast vervangen na waterschade.',
+    city: 'Roosendaal',
+    title: 'Zakelijke laadoplossing bij tandartspraktijk in Roosendaal',
+    description:
+      'Voor een zakelijke klant hebben wij een krachtstekkeraansluiting met een handmatige net-/aggregaatomschakelaar geïnstalleerd. Hierdoor kan bij een stroomuitval eenvoudig worden overgeschakeld van het elektriciteitsnet naar een noodstroomaggregaat. Zo blijven essentiële installaties en bedrijfsprocessen ook tijdens een stroomonderbreking operationeel.',
     details:
-      'Na waterschade in de meterkast hebben wij de volledige groepenkast vervangen, inclusief aardlekschakelaars en bekabeling waar nodig. Na afloop is een NEN-gecertificeerde keuring uitgevoerd zodat de installatie weer veilig en conform norm is.',
-    resultaat: 'Veilige NEN-gecertificeerde installatie.',
+      'Voor een tandartspraktijk in Roosendaal heeft KMS Installaties een Zaptec Go 2-laadstation geleverd en geïnstalleerd.\n\nMet deze slimme laadoplossing profiteert de praktijk van efficiënt laden, inzicht in het laadverbruik, lagere laadkosten en een duurzamere bedrijfsvoering.\n\nKMS Installaties biedt zakelijke klanten toekomstgerichte laadoplossingen op maat, van persoonlijk advies tot professionele installatie en oplevering.\n\nOok uw bedrijf voorbereiden op elektrisch rijden? KMS Installaties helpt u graag verder.',
+    resultaat:
+      'Dankzij de Zaptec Go 2 kunnen elektrische voertuigen efficiënt en veilig worden opgeladen op eigen terrein. Hiermee draagt de praktijk bij aan een duurzamere bedrijfsvoering en is zij voorbereid op de groei van elektrisch rijden.',
   },
   {
     id: 'elektra-rotterdam-nieuwbouw',
     category: 'Elektra',
     city: 'Rotterdam',
-    title: 'Complete elektra nieuwbouwwoning',
-    description: 'Volledige elektrische aanleg inclusief laadpaal-aansluiting.',
+    title: 'Complete renovatie van de elektrische installatie in een woning',
+    description:
+      'Voor deze woning hebben wij de volledige elektrische installatie vernieuwd. De werkzaamheden omvatten het frezen van sleuven, het aanleggen van nieuwe bekabeling met aarding, het plaatsen van stopcontacten, schakelmateriaal en wandverlichting, en het realiseren van een veilige en toekomstbestendige installatie volgens de geldende NEN-normen.',
     details:
-      'Voor deze nieuwbouwwoning hebben wij de complete elektra-installatie verzorgd: groepenkast, bekabeling, stopcontacten, verlichtingspunten en een laadpaal-aansluiting. Alles afgestemd op het bouwplan en opgeleverd binnen de afgesproken opleverdatum.',
-    resultaat: 'Gebruiksklare installatie opgeleverd binnen planning.',
+      'Voor deze woning hebben wij de volledige elektrische installatie vernieuwd. De werkzaamheden omvatten het frezen van sleuven, het aanleggen van nieuwe bekabeling met aarding, het plaatsen van stopcontacten, schakelmateriaal en wandverlichting, en het realiseren van een veilige en toekomstbestendige installatie volgens de geldende NEN-normen.',
+    resultaat:
+      'De woning beschikt nu over een volledig vernieuwde, veilige en moderne elektrische installatie die klaar is voor jarenlang betrouwbaar gebruik.',
   },
   {
     id: 'elektra-ridderkerk-groepenkast',
     category: 'Elektra',
-    city: 'Ridderkerk',
-    title: 'Groepenkast moderniseren',
-    description: 'Oude groepenkast vervangen met aardlekbeveiliging en groepenverklaring.',
+    city: 'Rotterdam',
+    title: 'Splitsing van één woning naar twee zelfstandige woningen',
+    description:
+      'Voor dit project hebben wij de complete elektrische installatie vernieuwd ten behoeve van de woningsplitsing. De bestaande installatie is veilig buiten bedrijf gesteld en volledig vervangen door twee afzonderlijke installaties, elk voorzien van een eigen groepenkast, bekabeling, schakelmateriaal en stopcontacten. De installaties zijn aangelegd volgens de geldende NEN-normen en volledig afgestemd op de nieuwe indeling van beide woningen.',
     details:
-      'Verouderde groepenkast vervangen door een moderne installatie met voldoende groepen, aardlekbeveiliging en nette oplevering. Inclusief controle van de bestaande bedrading en oplevering met groepenverklaring.',
-    resultaat: 'Veilige, overzichtelijke meterkast klaar voor de toekomst.',
+      'Voor dit project hebben wij de complete elektrische installatie vernieuwd ten behoeve van de woningsplitsing. De bestaande installatie is veilig buiten bedrijf gesteld en volledig vervangen door twee afzonderlijke installaties, elk voorzien van een eigen groepenkast, bekabeling, schakelmateriaal en stopcontacten. De installaties zijn aangelegd volgens de geldende NEN-normen en volledig afgestemd op de nieuwe indeling van beide woningen.',
+    resultaat:
+      'Beide woningen beschikken nu over een volledig zelfstandige, veilige en toekomstbestendige elektrische installatie, gereed voor zelfstandig gebruik.',
   },
   {
     id: 'elektra-dordrecht-verlichting',
@@ -72,12 +78,14 @@ export const allProjects: Project[] = [
   {
     id: 'laadpaal-dordrecht-bedrijf',
     category: 'Laadpaal',
-    city: 'Dordrecht',
-    title: 'Laadpaal installatie bedrijfspand',
-    description: 'Drie laadpalen geplaatst met dynamic loadbalancing.',
+    city: 'Kappelle',
+    title: 'Installatie van een Zaptec Go 2 op laadzuil met load balancing en zonneladen',
+    description:
+      'Voor deze klant hebben wij een Zaptec Go 2 laadpaal op een vrijstaande laadzuil geïnstalleerd. De installatie is voorzien van dynamische load balancing en volledig ingeregeld voor zonneladen, zodat de laadpaal automatisch gebruikmaakt van overtollige energie uit de zonnepanelen en het beschikbare vermogen optimaal verdeelt.',
     details:
-      'Drie laadpalen geïnstalleerd op het parkeerterrein van een bedrijfspand, gekoppeld via dynamic loadbalancing zodat het totale vermogen binnen de capaciteit van de aansluiting blijft. Inclusief bekabeling, groepenkast-uitbreiding en gebruikersinstructie voor medewerkers.',
-    resultaat: "Medewerkers kunnen elektrische auto's opladen tijdens werktijd.",
+      'Voor deze klant hebben wij een Zaptec Go 2 laadpaal op een vrijstaande laadzuil geïnstalleerd. De installatie is voorzien van dynamische load balancing en volledig ingeregeld voor zonneladen, zodat de laadpaal automatisch gebruikmaakt van overtollige energie uit de zonnepanelen en het beschikbare vermogen optimaal verdeelt.',
+    resultaat:
+      'De klant beschikt nu over een slimme en toekomstbestendige laadoplossing die veilig laadt, optimaal gebruikmaakt van zonne-energie en overbelasting van de elektrische installatie voorkomt.',
   },
   {
     id: 'laadpaal-zwijndrecht-thuis',
@@ -94,12 +102,14 @@ export const allProjects: Project[] = [
   {
     id: 'laadpaal-barendrecht-zakelijk',
     category: 'Laadpaal',
-    city: 'Barendrecht',
-    title: 'Zakelijke laadpunten op kantoor',
-    description: 'Twee laadpunten voor medewerkers en bezoekers.',
+    city: 'Ridderkerk',
+    title: 'Installatie van een gebruiksvriendelijke laadpaal aan huis',
+    description:
+      'Voor deze particuliere klant hebben wij een laadpaal aan huis geïnstalleerd, inclusief aansluiting op de meterkast en volledige configuratie. De laadoplossing is eenvoudig te bedienen en speciaal overzichtelijk ingesteld, zodat ook senioren er veilig en zonder ingewikkelde handelingen gebruik van kunnen maken.',
     details:
-      'Twee laadpunten geïnstalleerd bij een kantoorlocatie, inclusief planning van kabelroutes en oplevering met korte instructie voor gebruikers.',
-    resultaat: 'Laadvoorziening klaar voor dagelijks zakelijk gebruik.',
+      'Voor deze particuliere klant hebben wij een laadpaal aan huis geïnstalleerd, inclusief aansluiting op de meterkast en volledige configuratie. De laadoplossing is eenvoudig te bedienen en speciaal overzichtelijk ingesteld, zodat ook senioren er veilig en zonder ingewikkelde handelingen gebruik van kunnen maken.',
+    resultaat:
+      'De klant beschikt nu over een veilige, gebruiksvriendelijke laadoplossing waarmee de elektrische auto eenvoudig thuis kan worden opgeladen.',
   },
 
   // Airconditioning (3)
@@ -119,33 +129,38 @@ export const allProjects: Project[] = [
     id: 'airco-rotterdam-mitsubishi',
     category: 'Airconditioning',
     city: 'Rotterdam',
-    title: '3x Mitsubishi Heavy airco-units',
-    description: 'Drie units op plat dak, samenwerking met dakdekker.',
+    title: 'Installatie van drie Mitsubishi Heavy airconditioners in een woning',
+    description:
+      'Voor deze particuliere klant hebben wij drie Mitsubishi Heavy airconditioners geïnstalleerd in de slaapkamers voor optimaal comfort. De werkzaamheden zijn uitgevoerd in samenwerking met een dakdekker en betonboorder, waarbij de leidingdoorvoeren professioneel en waterdicht zijn afgewerkt. De installaties zijn zorgvuldig geplaatst voor een nette afwerking, optimale prestaties en een comfortabel binnenklimaat.',
     details:
-      'Drie binnenunits met bijbehorende buitenunits op een plat dak geplaatst. Koelleidingen netjes weggewerkt, condensafvoer aangesloten en systeem gekoppeld aan de app van de klant voor bediening per verdieping.',
+      'Voor deze particuliere klant hebben wij drie Mitsubishi Heavy airconditioners geïnstalleerd in de slaapkamers voor optimaal comfort. De werkzaamheden zijn uitgevoerd in samenwerking met een dakdekker en betonboorder, waarbij de leidingdoorvoeren professioneel en waterdicht zijn afgewerkt. De installaties zijn zorgvuldig geplaatst voor een nette afwerking, optimale prestaties en een comfortabel binnenklimaat.',
     resultaat: 'Comfortabel binnenklimaat alle verdiepingen, app-gestuurd.',
   },
   {
     id: 'airco-zwijndrecht-kantoor',
     category: 'Airconditioning',
-    city: 'Zwijndrecht',
-    title: 'Klimaatbeheersing kantoorruimte',
-    description: 'Multisplit-systeem voor open kantoor van 200m2.',
+    city: 'Breda',
+    title: 'Installatie van een LG ARTCOOL Gallery (schilderijmodel) airconditioner',
+    description:
+      'Voor deze particuliere klant hebben wij een LG ARTCOOL Gallery airconditioner geïnstalleerd. Ondanks de beperkte beschikbare wandruimte hebben wij door nauwkeurig inmeten en vakmanschap een strakke, symmetrische plaatsing gerealiseerd. De installatie is netjes afgewerkt, waarbij design en comfort perfect samenkomen.',
     details:
-      'Multisplit airconditioningsysteem ontworpen en geïnstalleerd voor een open kantoorruimte van circa 200 m². Zones ingesteld voor efficiënt koelen en verwarmen, met aandacht voor geluidsniveau tijdens kantooruren.',
-    resultaat: 'Stabiele temperatuur het hele jaar, lagere energiekosten.',
+      'Voor deze particuliere klant hebben wij een LG ARTCOOL Gallery airconditioner geïnstalleerd. Ondanks de beperkte beschikbare wandruimte hebben wij door nauwkeurig inmeten en vakmanschap een strakke, symmetrische plaatsing gerealiseerd. De installatie is netjes afgewerkt, waarbij design en comfort perfect samenkomen.',
+    resultaat:
+      'De klant geniet nu van een stijlvolle airconditioner die naadloos in het interieur past, gecombineerd met een comfortabel en energiezuinig binnenklimaat.',
   },
 
   // Ventilatie (1)
   {
     id: 'ventilatie-ridderkerk-wtw',
     category: 'Ventilatie',
-    city: 'Ridderkerk',
-    title: 'Vervangen WTW-unit en leidingen',
-    description: 'Oude WTW vervangen, leidingen vernieuwd.',
+    city: 'Zwijndrecht',
+    title: 'Vervanging van een WTW-unit inclusief leidingwerk',
+    description:
+      'Voor deze woning hebben wij de bestaande WTW-installatie vervangen door een nieuwe, energiezuinige WTW-unit. Daarnaast is het leidingwerk vernieuwd en geoptimaliseerd voor een betere luchtverdeling, hogere efficiëntie en een gezond binnenklimaat. De complete installatie is zorgvuldig ingeregeld en getest voor optimale prestaties.',
     details:
-      'Verouderde WTW-unit vervangen door een modern systeem met hogere rendement. Ventilatiekanalen geïnspecteerd en waar nodig vernieuwd. Afstelling uitgevoerd voor optimale luchtwisseling en comfort.',
-    resultaat: 'Betere luchtkwaliteit, lagere stookkosten.',
+      'Voor deze woning hebben wij de bestaande WTW-installatie vervangen door een nieuwe, energiezuinige WTW-unit. Daarnaast is het leidingwerk vernieuwd en geoptimaliseerd voor een betere luchtverdeling, hogere efficiëntie en een gezond binnenklimaat. De complete installatie is zorgvuldig ingeregeld en getest voor optimale prestaties.',
+    resultaat:
+      'De woning beschikt nu over een moderne en energiezuinige WTW-installatie die zorgt voor een comfortabel en gezond binnenklimaat met optimale ventilatie.',
   },
 
   // Camera's (1)
@@ -153,11 +168,13 @@ export const allProjects: Project[] = [
     id: 'cameras-almere-woning',
     category: "Camera's",
     city: 'Almere',
-    title: 'Camerabeveiliging woning',
-    description: 'Volledig systeem met app-koppeling.',
+    title: 'Installatie van camerabeveiliging bij een woning',
+    description:
+      "Voor deze particuliere klant hebben wij een compleet camerabeveiligingssysteem geïnstalleerd rondom de woning. De camera's zijn strategisch geplaatst voor optimale dekking van de entree, oprit en tuin. Het systeem is volledig geconfigureerd, inclusief live meekijken via een smartphone en bewegingsmeldingen.",
     details:
-      'Camerasysteem geïnstalleerd rondom de woning met app-koppeling, pushmeldingen bij bewegingsdetectie en opname op lokaal NVR-systeem. Installatie AVG-conform uitgevoerd met duidelijke uitleg aan de bewoners.',
-    resultaat: '24/7 live zicht via smartphone.',
+      "Voor deze particuliere klant hebben wij een compleet camerabeveiligingssysteem geïnstalleerd rondom de woning. De camera's zijn strategisch geplaatst voor optimale dekking van de entree, oprit en tuin. Het systeem is volledig geconfigureerd, inclusief live meekijken via een smartphone en bewegingsmeldingen.",
+    resultaat:
+      'De woning is nu optimaal beveiligd met een betrouwbaar camerasysteem, waardoor de klant altijd en overal zicht heeft op de eigen woning.',
   },
 
   // Vastgoed (1)
